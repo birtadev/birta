@@ -1,0 +1,318 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* What this version adds to the stylesheet (extensions/). */
+@import "../extensions/styles.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-ground: var(--ground);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  /* Geist Mono and Space Grotesk have no Cyrillic: the companion faces next in
+     each stack catch those glyphs (see the font setup in app/layout.tsx). The
+     primary faces are named literally, not through their next/font variables:
+     each variable ends in a synthetic "<Face> Fallback" — a local Arial with
+     full Cyrillic — which would catch those glyphs before the companion. */
+  --font-mono: "Geist Mono", var(--font-mono-cyrillic);
+  --font-display: "Space Grotesk", var(--font-display-cyrillic);
+  --font-heading: "Space Grotesk", var(--font-display-cyrillic);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart: var(--chart);
+  --color-chart-soft: var(--chart-soft);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-bright: var(--brand-bright);
+  --color-console: var(--console);
+  --color-console-foreground: var(--console-foreground);
+  --color-console-muted: var(--console-muted);
+  --color-console-border: var(--console-border);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@theme {
+  /* Strong ease-out for UI entrances, exits and state fades. Deliberately not
+     named --ease-out: that token is Tailwind's own cubic-bezier(0, 0, 0.2, 1),
+     and overriding it would retime every existing `ease-out` in the app. */
+  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+
+  /* The directory-badge rail: the track holds its row twice, so sliding by half its
+     width lands the second copy exactly where the first began and the loop has no seam. */
+  --animate-marquee: marquee 60s linear infinite;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+:root {
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.141 0.005 285.823);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.141 0.005 285.823);
+  /* Primary action = the brand accent, so every default button carries teal. */
+  --primary: var(--brand);
+  --primary-foreground: var(--brand-foreground);
+  /* Brand accent — deep teal (#0F766E). Dark enough to carry WHITE button text
+     and to read as accent text on the light ground; the single "live / secure /
+     connected" signal. --brand-bright (#5EEAD4) is its counterpart on the dark
+     console, where the deep shade would sink into the background. */
+  --brand: oklch(0.53 0.085 184);
+  --brand-foreground: oklch(0.985 0 0);
+  --brand-bright: oklch(0.86 0.1 178);
+  /* Console surface — the dark publish-terminal; stays dark in both themes. */
+  --console: oklch(0.17 0.008 264);
+  --console-foreground: oklch(0.92 0.004 264);
+  --console-muted: oklch(0.62 0.012 264);
+  --console-border: oklch(1 0 0 / 9%);
+  --secondary: oklch(0.967 0.001 286.375);
+  --secondary-foreground: oklch(0.21 0.006 285.885);
+  --muted: oklch(0.967 0.001 286.375);
+  --muted-foreground: oklch(0.552 0.016 285.938);
+  --accent: oklch(0.967 0.001 286.375);
+  --accent-foreground: oklch(0.21 0.006 285.885);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.92 0.004 286.32);
+  --input: oklch(0.92 0.004 286.32);
+  --ring: oklch(0.705 0.015 286.067);
+  --chart-1: oklch(0.871 0.006 286.286);
+  --chart-2: oklch(0.552 0.016 285.938);
+  --chart-3: oklch(0.442 0.017 285.786);
+  --chart-4: oklch(0.37 0.013 285.805);
+  --chart-5: oklch(0.274 0.006 286.033);
+  /* The single-series chart colour. The --chart-1..5 ramp above is a monochrome
+     gray scale whose lightest step is near-white, so a lone series drawn with it
+     all but disappears on this ground; a visitor line is the brand accent, with
+     --chart-soft as its area fill. On the dark theme it flips to --brand-bright
+     for the same reason --brand-bright exists at all (see the note above). */
+  --chart: var(--brand);
+  --chart-soft: color-mix(in oklab, var(--brand) 12%, transparent);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.141 0.005 285.823);
+  --sidebar-primary: oklch(0.21 0.006 285.885);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.967 0.001 286.375);
+  --sidebar-accent-foreground: oklch(0.21 0.006 285.885);
+  --sidebar-border: oklch(0.92 0.004 286.32);
+  --sidebar-ring: oklch(0.705 0.015 286.067);
+  /* What the two cards of the panel, the menu and the page, lie on. */
+  --ground: oklch(0.945 0.003 286.35);
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.141 0.005 285.823);
+}
+
+.dark {
+  --ground: oklch(0.1 0.004 285.823);
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.21 0.006 285.885);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.21 0.006 285.885);
+  --popover-foreground: oklch(0.985 0 0);
+  /* Primary + brand inherit the deep teal (and white foreground) from :root, so
+     buttons stay readable in both themes; only dark neutrals are overridden. */
+  --primary: var(--brand);
+  --primary-foreground: var(--brand-foreground);
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.274 0.006 286.033);
+  --muted-foreground: oklch(0.705 0.015 286.067);
+  --accent: oklch(0.274 0.006 286.033);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.552 0.016 285.938);
+  --chart-1: oklch(0.871 0.006 286.286);
+  --chart-2: oklch(0.552 0.016 285.938);
+  --chart-3: oklch(0.442 0.017 285.786);
+  --chart-4: oklch(0.37 0.013 285.805);
+  --chart-5: oklch(0.274 0.006 286.033);
+  --chart: var(--brand-bright);
+  --chart-soft: color-mix(in oklab, var(--brand-bright) 14%, transparent);
+  --sidebar: oklch(0.21 0.006 285.885);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.274 0.006 286.033);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.552 0.016 285.938);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  /* Display face for top-level headings, product-wide (theme token --font-heading). */
+  h1,
+  h2 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* The agent's mark while it works: the dome rises out from under the horizon, flares and
+   sets again; the hairs of the horizon breathe with it. Colour comes from currentColor. */
+@keyframes working-mark-rise {
+  0% {
+    transform: translateY(12px);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  45% {
+    transform: translateY(0);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  62% {
+    transform: translateY(0);
+    filter: drop-shadow(0 0 5px color-mix(in oklch, currentColor 35%, transparent))
+      drop-shadow(0 0 1px currentColor);
+  }
+  80% {
+    transform: translateY(0);
+    filter: drop-shadow(0 0 1.5px color-mix(in oklch, currentColor 35%, transparent));
+  }
+  100% {
+    transform: translateY(12px);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+}
+
+@keyframes working-mark-horizon {
+  0%,
+  100% {
+    transform: scaleX(0.55);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+svg[data-working] .working-mark-sun {
+  animation: working-mark-rise 2.2s cubic-bezier(0.45, 0, 0.2, 1) infinite;
+}
+
+svg[data-working] .working-mark-hair-left,
+svg[data-working] .working-mark-hair-right {
+  transform-box: fill-box;
+  animation: working-mark-horizon 2.2s ease-in-out infinite;
+}
+
+svg[data-working] .working-mark-hair-left {
+  transform-origin: right center;
+}
+
+svg[data-working] .working-mark-hair-right {
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-working] .working-mark-sun,
+  svg[data-working] .working-mark-hair-left,
+  svg[data-working] .working-mark-hair-right {
+    animation: none;
+  }
+}
+
+/* Project tags: twelve fixed colours, a tag's text picks one. Each pair keeps
+   the text readable on its own ground: a pale tint with a deep ink on the light theme, a
+   deep tint with a pale ink on the dark one. Same hue order in both, so a tag keeps its
+   colour family across themes. */
+:root {
+  --tag-0-bg: oklch(0.93 0.05 25);
+  --tag-0-fg: oklch(0.4 0.1 25);
+  --tag-1-bg: oklch(0.93 0.05 55);
+  --tag-1-fg: oklch(0.4 0.1 55);
+  --tag-2-bg: oklch(0.93 0.05 85);
+  --tag-2-fg: oklch(0.4 0.1 85);
+  --tag-3-bg: oklch(0.93 0.05 110);
+  --tag-3-fg: oklch(0.4 0.1 110);
+  --tag-4-bg: oklch(0.93 0.05 140);
+  --tag-4-fg: oklch(0.4 0.1 140);
+  --tag-5-bg: oklch(0.93 0.05 165);
+  --tag-5-fg: oklch(0.4 0.1 165);
+  --tag-6-bg: oklch(0.93 0.05 190);
+  --tag-6-fg: oklch(0.4 0.1 190);
+  --tag-7-bg: oklch(0.93 0.05 215);
+  --tag-7-fg: oklch(0.4 0.1 215);
+  --tag-8-bg: oklch(0.93 0.05 245);
+  --tag-8-fg: oklch(0.4 0.1 245);
+  --tag-9-bg: oklch(0.93 0.05 275);
+  --tag-9-fg: oklch(0.4 0.1 275);
+  --tag-10-bg: oklch(0.93 0.05 305);
+  --tag-10-fg: oklch(0.4 0.1 305);
+  --tag-11-bg: oklch(0.93 0.05 340);
+  --tag-11-fg: oklch(0.4 0.1 340);
+}
+
+.dark {
+  --tag-0-bg: oklch(0.34 0.06 25);
+  --tag-0-fg: oklch(0.92 0.05 25);
+  --tag-1-bg: oklch(0.34 0.06 55);
+  --tag-1-fg: oklch(0.92 0.05 55);
+  --tag-2-bg: oklch(0.34 0.06 85);
+  --tag-2-fg: oklch(0.92 0.05 85);
+  --tag-3-bg: oklch(0.34 0.06 110);
+  --tag-3-fg: oklch(0.92 0.05 110);
+  --tag-4-bg: oklch(0.34 0.06 140);
+  --tag-4-fg: oklch(0.92 0.05 140);
+  --tag-5-bg: oklch(0.34 0.06 165);
+  --tag-5-fg: oklch(0.92 0.05 165);
+  --tag-6-bg: oklch(0.34 0.06 190);
+  --tag-6-fg: oklch(0.92 0.05 190);
+  --tag-7-bg: oklch(0.34 0.06 215);
+  --tag-7-fg: oklch(0.92 0.05 215);
+  --tag-8-bg: oklch(0.34 0.06 245);
+  --tag-8-fg: oklch(0.92 0.05 245);
+  --tag-9-bg: oklch(0.34 0.06 275);
+  --tag-9-fg: oklch(0.92 0.05 275);
+  --tag-10-bg: oklch(0.34 0.06 305);
+  --tag-10-fg: oklch(0.92 0.05 305);
+  --tag-11-bg: oklch(0.34 0.06 340);
+  --tag-11-fg: oklch(0.92 0.05 340);
+}

@@ -1,0 +1,442 @@
+/* Styles for the review widget. They live inside a closed shadow root,
+   so nothing here reaches the site and nothing on the site reaches in — `all:initial`
+   on the host cuts inheritance from the page in both directions.
+   Folded into widget.js by lib/review/asset.ts.
+
+   The palette is the panel's own console surface, in hex: this file is served onto a
+   published page with no stylesheet of ours behind it, so the tokens of globals.css
+   cannot be referenced — only mirrored.
+
+   One accent, two grounds. Everything the widget draws ON THE SITE — pins, the
+   highlight, the filled buttons — is --brand, the product's own teal, white text on
+   it exactly as on the panel's buttons. Everything drawn on the widget's OWN dark
+   console — the number chip, the resolve switch, focus — is --brand-bright, which
+   exists because the deep shade sinks into that ground. There is no second hue: a
+   resolved remark is drawn quieter, not in another colour. */
+
+/* Placement and font of the host itself are forced inline by host.js (HOST_STYLE): a :host
+   rule loses to any rule the site writes for the same element. The palette is
+   declared on every element of the root rather than once on the host for the same
+   reason — a site rule such as `div { --bg: red }` would otherwise set it on the host
+   and every part of the widget would inherit the site's value. */
+:host {
+  --vl: 0px;
+  --vb: 0px;
+  --vw: 100vw;
+}
+
+* {
+  /* Deliberately a tooling surface, not the site's: dark, unmistakably ours. */
+  --bg: rgba(22, 24, 29, 0.9);      /* --console lifted one step, glassed */
+  --bg-solid: #16181d;
+  --fg: #e3e4e7;                    /* --console-foreground */
+  --mut: #8b8f97;                   /* --console-muted, a hair brighter for 12px */
+  --dim: #5f636b;                   /* captions that only frame the list: heading, key hints */
+  --bd: rgba(255, 255, 255, 0.09);  /* --console-border, for the dividers inside */
+  /* The outer edge is stronger than the inner ones: over a dark site the shadow has
+     almost nothing to fall on, and the hairline is all that separates panel from page. */
+  --edge: rgba(255, 255, 255, 0.14);
+  --bd-lit: rgba(255, 255, 255, 0.22);
+  --in: rgba(9, 10, 13, 0.75);      /* input wells, darker than the panel */
+  --ac: #1c7066;                    /* --brand, as the panel paints it */
+  --ac-fg: #fafafa;                 /* --brand-foreground */
+  --ac-lit: #83e7d1;                /* --brand-bright, for accent on our own dark */
+  --ac-w: rgba(131, 231, 209, 0.14);
+  --bad: #f47b74;
+  /* Tinted to the surface rather than pure black, and layered: a tight contact
+     shadow under the edge, a wide one for the lift off the page. */
+  --sh: 0 1px 2px rgba(6, 7, 10, 0.4), 0 12px 32px -8px rgba(6, 7, 10, 0.55),
+        0 2px 8px -2px rgba(6, 7, 10, 0.4);
+  /* The lit top edge that makes a glass panel read as a physical surface. */
+  --lip: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --ease: cubic-bezier(0.23, 1, 0.32, 1); /* the app's own --ease-out-quint */
+}
+
+button { font: inherit; border: 0; cursor: pointer; color: inherit; }
+textarea { font: inherit; }
+button:focus-visible,
+textarea:focus-visible { outline: 2px solid var(--ac-lit); outline-offset: 2px; }
+
+/* Layers, because the parts are appended in whatever order state changes ask for:
+   the catcher sits under everything it exists to protect, pins over the page, the
+   panel over the pins, and the menu stays reachable above all of it. */
+.catch { position: fixed; inset: 0; z-index: 1; pointer-events: auto; cursor: crosshair; }
+
+/* The element under the cursor, and the one a panel is currently about. Neither
+   transitions: both are repositioned per frame, and an eased box lags the cursor. */
+.hov, .anch {
+  position: fixed;
+  z-index: 2;
+  border-radius: 5px;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+.hov {
+  border: 2px solid var(--ac);
+  background: rgba(28, 112, 102, 0.16);
+  /* Two rings, because the ground is someone else's: a light hairline reads on a dark
+     site where the teal alone would disappear, a teal glow reads on a light one. */
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.22), 0 0 0 5px rgba(28, 112, 102, 0.18);
+}
+/* Quieter than the hover box: it stays up for as long as the panel is open, so it
+   marks the subject without competing with what is being written about it. */
+.anch {
+  border: 1.5px dashed rgba(28, 112, 102, 0.9);
+  background: rgba(28, 112, 102, 0.1);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.tip {
+  position: fixed;
+  z-index: 5;
+  pointer-events: none;
+  background: rgba(9, 10, 13, 0.92);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--fg);
+  border: 1px solid var(--bd);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font: 11px/1.4 ui-monospace, "SF Mono", monospace;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  max-width: calc(var(--vw) - 24px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: var(--sh);
+}
+
+.pin {
+  position: fixed;
+  z-index: 3;
+  pointer-events: auto;
+  transform: translate(-50%, -50%);
+  min-width: 24px;
+  height: 24px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--ac);
+  color: var(--ac-fg);
+  font: 600 12px/24px system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  /* A light hairline, then the drop: on a dark site the pin would otherwise be a
+     teal smudge on near-black. */
+  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.3), 0 2px 6px rgba(6, 7, 10, 0.45);
+  transition: transform 0.16s var(--ease), box-shadow 0.16s var(--ease);
+  animation: pin-in 0.24s var(--ease) both;
+  animation-delay: calc(var(--i, 0) * 35ms);
+}
+.pin.stay { animation: none; }
+.pin:hover { transform: translate(-50%, -50%) scale(1.14); box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.45), 0 0 0 5px rgba(28, 112, 102, 0.3), 0 3px 10px rgba(6, 7, 10, 0.5); }
+.pin:active { transform: translate(-50%, -50%) scale(0.98); }
+@keyframes pin-in { from { opacity: 0; transform: translate(-50%, -50%) scale(0.5); } }
+
+.pop {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 4;
+  width: min(370px, calc(var(--vw) - 24px));
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  backdrop-filter: blur(24px) saturate(150%);
+  color: var(--fg);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  box-shadow: var(--lip), var(--sh);
+  overflow: hidden;
+  animation: pop-in 0.2s var(--ease) both;
+}
+@keyframes pop-in { from { opacity: 0; transform: translateY(6px) scale(0.985); } }
+
+.hd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 8px 10px 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--bd);
+  cursor: grab;
+  font-size: 12px;
+  color: var(--mut);
+}
+.hd:active { cursor: grabbing; }
+/* The thread's number, drawn as the pin it was opened from. */
+.hd .no {
+  flex: none;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--ac-w);
+  color: var(--ac-lit);
+  font: 600 11px/20px system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.hd .no.done { background: rgba(255, 255, 255, 0.07); color: var(--mut); }
+.hd .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; letter-spacing: 0.01em; }
+.hd button {
+  background: none;
+  color: var(--mut);
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  transition: background-color 0.16s var(--ease), color 0.16s var(--ease);
+}
+.hd button:hover { background: rgba(255, 255, 255, 0.08); color: var(--fg); }
+.hd button:active { transform: scale(0.96); }
+.hd button.x { font-size: 13px; line-height: 1; padding: 5px 7px; }
+/* The resolve switch is the one header control that acts on the thread, so it is
+   drawn as a control: bare text there read as part of the title. */
+.hd button.tog { border: 1px solid var(--bd); }
+.hd button.tog:hover { border-color: var(--bd-lit); }
+.hd button.done { color: var(--ac-lit); background: var(--ac-w); border-color: transparent; }
+
+.list { overflow: auto; padding: 2px 0; overscroll-behavior: contain; }
+.msg { padding: 10px 12px 11px; border-top: 1px solid var(--bd); }
+.msg:first-child { border-top: 0; }
+.msg .who { display: flex; align-items: baseline; gap: 8px; font-size: 11px; color: var(--mut); margin-bottom: 4px; }
+.msg .who .nm { font-weight: 500; color: color-mix(in srgb, var(--fg) 72%, transparent); letter-spacing: 0.01em; }
+.msg .who .sp { flex: 1; }
+/* "you" and "guest" beside a signature. Quieter than the name and quieter
+   than the time: it qualifies who wrote the remark, it is not part of who they are. */
+.msg .who .tag, .peek .who .tag {
+  flex: none;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+}
+/* One's own controls stay out of the reading until they are wanted: four items of
+   chrome per message made the thread look like a toolbar with text under it. */
+.msg .act { display: flex; gap: 2px; opacity: 0; transition: opacity 0.16s var(--ease); }
+.msg:hover .act, .msg:focus-within .act { opacity: 1; }
+.msg .act button {
+  background: none;
+  color: var(--mut);
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  transition: background-color 0.16s var(--ease), color 0.16s var(--ease);
+}
+.msg .act button:hover { background: rgba(255, 255, 255, 0.08); color: var(--fg); }
+.msg .act button.del:hover { color: var(--bad); }
+.msg .body { font-size: 13px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; text-wrap: pretty; }
+/* The agent's "Open vN" and the notice only the author reads. */
+.msg .mact { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 500; color: var(--ac-lit); text-decoration: none; }
+.msg .mact:hover { text-decoration: underline; }
+.msg .mnote { margin-top: 6px; font-size: 12px; color: var(--mut); }
+/* Two-step delete, inline: a browser dialog would throw the reviewer out of the page
+   they are reading, and out of the widget's own language. */
+.ask { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--mut); }
+.ask .q { flex: 1; }
+.ask button { padding: 4px 9px; border-radius: 7px; font-size: 12px; background: rgba(255, 255, 255, 0.08); }
+.ask button.yes { background: color-mix(in srgb, var(--bad) 22%, transparent); color: var(--bad); font-weight: 500; }
+/* The discard question stands in the composer's own button row rather than under it, so it is built to that row's measurements: same offset, same button
+   height, quiet answer on the left where Cancel was and loud one on the right where
+   Send was. A shorter row would make the foot of the window jump every time the
+   question came and went, which is the one thing a question must not do. */
+.ask.dis { gap: 4px; margin-top: 9px; }
+.ask.dis button { padding: 8px 12px; border-radius: 8px; background: none; }
+.ask.dis button:hover { background: rgba(255, 255, 255, 0.08); color: var(--fg); }
+.ask.dis button.yes { padding: 8px 15px; font-weight: 600; background: color-mix(in srgb, var(--bad) 22%, transparent); }
+.ask.dis button.yes:hover { background: color-mix(in srgb, var(--bad) 30%, transparent); color: var(--bad); }
+
+.ft { padding: 10px 12px 12px; border-top: 1px solid var(--bd); }
+textarea {
+  width: 100%;
+  min-height: 62px;
+  resize: vertical;
+  box-sizing: border-box;
+  background: var(--in);
+  color: var(--fg);
+  border: 1px solid var(--bd);
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  transition: border-color 0.16s var(--ease), box-shadow 0.16s var(--ease);
+}
+textarea::placeholder { color: var(--mut); }
+textarea:focus { outline: none; border-color: rgba(131, 231, 209, 0.5); box-shadow: 0 0 0 3px var(--ac-w); }
+.row { display: flex; align-items: center; gap: 4px; margin-top: 9px; }
+.row .sp { flex: 1; font-size: 11px; color: var(--mut); }
+/* The "@" list: over the window at the caret, one agent a row. */
+.mn {
+  pointer-events: auto; position: fixed; z-index: 6; width: 264px; padding: 4px;
+  background: #1e2127; border: 1px solid var(--edge); border-radius: 10px;
+  box-shadow: var(--lip), 0 1px 2px rgba(6, 7, 10, 0.4), 0 16px 36px -10px rgba(6, 7, 10, 0.7);
+  font-size: 13px; color: var(--fg);
+  animation: pop-in 0.14s var(--ease) both;
+}
+.ml { padding: 6px 8px 4px; font-size: 11px; font-weight: 500; color: var(--dim); }
+.mi { display: flex; align-items: center; gap: 9px; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.mi.on, .mi:hover { background: rgba(255, 255, 255, 0.06); }
+.mi .av {
+  flex: none; width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center;
+  font-size: 11px; font-weight: 700; background: rgba(255, 255, 255, 0.1); color: var(--fg);
+}
+.mi .av.b { background: var(--ac); color: var(--ac-fg); }
+.mi .av svg { width: 14px; height: 14px; fill: currentColor; }
+.mi .nm { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.mi .hn { font-size: 12px; color: var(--mut); white-space: nowrap; }
+.mi .hn b { color: var(--ac-lit); font-weight: 600; }
+.mi .tg { margin-left: auto; font-size: 11px; color: var(--mut); border: 1px solid var(--bd); border-radius: 5px; padding: 1px 6px; }
+.mk { display: flex; gap: 12px; margin: 4px -4px -4px; padding: 6px 12px; border-top: 1px solid var(--bd); font-size: 11px; color: var(--dim); }
+.mk kbd { font: inherit; color: var(--mut); }
+/* An agent called in a message's text. */
+.mt { color: var(--ac-lit); background: var(--ac-w); border-radius: 4px; padding: 0 3px; font-weight: 500; }
+.row button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  background: none;
+  color: var(--mut);
+  transition: background-color 0.16s var(--ease), color 0.16s var(--ease),
+    transform 0.16s var(--ease), opacity 0.16s var(--ease);
+}
+.row button:hover { background: rgba(255, 255, 255, 0.08); color: var(--fg); }
+.row button.go { background: var(--ac); color: var(--ac-fg); font-weight: 600; padding: 8px 15px; }
+.row button.go:hover { background: color-mix(in srgb, var(--ac) 86%, #fff); }
+.row button:active { transform: scale(0.97); }
+.row button:disabled { opacity: 0.5; cursor: default; transform: none; }
+/* Not the accent at half strength — that reads as a muddied button rather than as a
+   button waiting for something. Nothing to send looks like nothing to send. */
+.row button.go:disabled,
+.row button.go:disabled:hover { background: rgba(255, 255, 255, 0.07); color: var(--mut); opacity: 1; }
+.err {
+  margin-top: 9px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--bad) 14%, transparent);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--bad);
+}
+
+/* What a guest is signing with, in the bottom-left corner the whole time
+   they are in show mode. Not a toast: this is a standing fact about them, not a passing
+   notice, so it neither animates in nor goes away on its own. The toast, which shares
+   this corner, is pushed above the plate whenever one is up. */
+.me {
+  pointer-events: none;
+  position: fixed;
+  z-index: 6;
+  left: calc(16px + var(--vl));
+  bottom: calc(64px + var(--vb));
+  max-width: min(260px, calc(var(--vw) - 32px));
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: var(--bg);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+  color: var(--mut);
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 11px;
+  line-height: 1.4;
+  box-shadow: var(--lip), var(--sh);
+}
+
+.toast {
+  pointer-events: none;
+  position: fixed;
+  z-index: 6;
+  left: calc(16px + var(--vl));
+  bottom: calc(68px + var(--vb));
+  max-width: min(320px, calc(var(--vw) - 32px));
+  background: var(--bg);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+  color: var(--fg);
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 12px;
+  line-height: 1.45;
+  text-wrap: pretty;
+  box-shadow: var(--lip), var(--sh);
+  animation: toast-in 0.22s var(--ease) both;
+}
+/* A guest in show mode has the name plate sitting where the toast would land, so the
+   toast takes the slot above it — the one notice and the one standing fact are both
+   up at once. */
+:host(.plate) .toast { bottom: calc(104px + var(--vb)); }
+@keyframes toast-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* The version a message was left on: a fact of its history, quieter than the name. */
+.msg .who .ver { font-variant-numeric: tabular-nums; opacity: 0.8; }
+/* One line per thread in the list: its number as a pin, the page, the first words. */
+.uitem {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  width: 100%;
+  padding: 9px 14px;
+  border: 0;
+  background: none;
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.uitem:hover { background: rgba(255, 255, 255, 0.05); }
+.uitem .no {
+  flex: none;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--ac-w);
+  color: var(--ac-lit);
+  font: 600 11px/20px system-ui, sans-serif;
+  text-align: center;
+}
+.uitem.done { color: var(--mut); }
+.uitem.done .no { background: rgba(255, 255, 255, 0.07); color: var(--mut); }
+.uitem .ut { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.uitem .up { font-size: 11px; color: var(--mut); }
+.uitem .ub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* A past version's notice: the menu's default corner, the toast's surface. */
+.past {
+  pointer-events: auto; position: fixed; z-index: 6;
+  left: calc(16px + var(--vl)); bottom: calc(16px + var(--vb));
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+  max-width: min(360px, calc(var(--vw) - 32px));
+  background: var(--bg); -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%);
+  color: var(--fg); border: 1px solid var(--edge); border-radius: 10px;
+  padding: 9px 12px; font-size: 12px; line-height: 1.45; box-shadow: var(--lip), var(--sh);
+}
+.past .go { color: var(--ac-lit); font-weight: 600; text-decoration: none; }
+.past .go:hover { text-decoration: underline; }
+/* A thread hint beside its pin: read at a glance, never in the way. */
+.peek {
+  pointer-events: none; position: fixed; z-index: 5;
+  width: min(280px, calc(var(--vw) - 24px));
+  background: var(--bg); -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%);
+  color: var(--fg); border: 1px solid var(--edge); border-radius: 10px;
+  padding: 10px 12px; font-size: 12px; line-height: 1.45; box-shadow: var(--lip), var(--sh);
+}
+.peek .pm + .pm, .peek .pn + .pm { margin-top: 6px; }
+.peek .who { display: flex; gap: 6px; font-size: 11px; color: var(--mut); margin-bottom: 2px; }
+.peek .who .ver { font-variant-numeric: tabular-nums; opacity: 0.8; }
+.peek .body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.peek .pn { margin-top: 6px; font-size: 11px; color: var(--mut); }
+
+/* Motion is decoration here — every one of these states is legible without it. */
+@media (prefers-reduced-motion: reduce) {
+  .menu button, .menu a.part, .mdone, .pin, .pop, .toast, .hd button, .row button, .msg .act, textarea {
+    transition: none;
+    animation: none;
+  }
+  .mdone:active, .pin:hover, .pin:active, .row button:active { transform: translate(0); }
+  .pin, .pin:hover, .pin:active { transform: translate(-50%, -50%); }
+}

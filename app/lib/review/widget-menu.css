@@ -1,0 +1,246 @@
+/* The Birta menu and its windows. Same console surface and tokens as
+   widget.css — this file is folded in after it by lib/review/asset.ts.
+
+   The menu is a pill on the console glass: the logo and, folded, the count of open
+   threads; unfolded, its parts. Done stands apart as a round brand-filled button,
+   because it is the one action that ends the whole mode. */
+
+.menu {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 40px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: var(--bg);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+  color: var(--fg);
+  border: 1px solid var(--edge);
+  box-shadow: var(--lip), var(--sh);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.menu:not(.open) { padding-right: 10px; }
+.menu .logo {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: none;
+  /* The logo is also the handle the menu is dragged by. */
+  cursor: grab;
+  touch-action: none;
+}
+.menu .logo.named { display: inline-flex; gap: 7px; width: auto; padding: 0 6px 0 5px; color: var(--fg); font: inherit; }
+.menu .logo .name { line-height: 1; }
+.menu .logo:active { cursor: grabbing; }
+.menu .logo:hover { background: rgba(255, 255, 255, 0.08); }
+.menu .ic { width: 18px; height: 18px; fill: var(--ac-lit); flex: none; }
+.menu .n {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+  color: var(--ac-lit);
+}
+.menu .part {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: none;
+  transition: background-color 0.16s var(--ease), color 0.16s var(--ease);
+}
+.menu .part:hover { background: rgba(255, 255, 255, 0.08); }
+.menu .part .n { color: var(--mut); }
+.menu .part.on { background: var(--ac-w); color: var(--ac-lit); }
+.menu .part.on .n { color: var(--ac-lit); }
+.menu .part.access { color: var(--mut); }
+.menu a.part { color: inherit; text-decoration: none; }
+.menu.tight .makeown { padding: 0 8px; }
+.menu.tight .makeown .t { display: none; }
+.menu.crowded .makeown, .menu.crowded .ownsep { display: none; }
+.menu a.part:focus-visible { outline: 2px solid var(--ac-lit); outline-offset: 2px; }
+.menu .part.access.on { color: var(--ac-lit); }
+.menu svg.gl { width: 15px; height: 15px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.menu .sep { width: 1px; height: 16px; margin: 0 3px; background: var(--bd); }
+
+.mdone {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 6;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--ac);
+  color: var(--ac-fg);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: var(--lip), var(--sh);
+  transition: transform 0.16s var(--ease);
+}
+.mdone:active { transform: scale(0.97); }
+
+/* A window the menu opens, above it: the thread list, the access window, the request
+   window. The popup's surface, narrower and without a header. */
+.mwin {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 5;
+  width: min(340px, calc(var(--vw) - 24px));
+  max-height: min(70vh, 520px);
+  overflow: auto;
+  box-sizing: border-box;
+  background: var(--bg);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  backdrop-filter: blur(24px) saturate(150%);
+  color: var(--fg);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  box-shadow: var(--lip), var(--sh);
+  font-size: 13px;
+  line-height: 1.45;
+  animation: pop-in 0.2s var(--ease) both;
+}
+.mwin.access, .mwin.request { padding: 0; width: min(392px, calc(var(--vw) - 24px)); display: flex; flex-direction: column; overflow: hidden; }
+/* Only the body scrolls: the head with its chip and the foot with the link stay in view. */
+.mwin.access .wb, .mwin.request .wb { flex: 1 1 auto; min-height: 0; overflow: auto; }
+.mwin.access .wb > *, .mwin.request .wb > * { flex-shrink: 0; }
+.mwin.access .wh, .mwin.access .wf, .mwin.request .wh, .mwin.request .wf { flex: none; }
+/* One height whatever the tab holds, so a short tab neither collapses the window nor
+   moves it: the tabs stay put and only the list scrolls. */
+.mwin.threads { padding: 6px 0; height: min(70vh, 420px); display: flex; flex-direction: column; overflow: hidden; }
+.mwin.threads .mtabs { flex: none; }
+.mwin.threads .list { flex: 1 1 auto; min-height: 0; }
+
+/* The thread list's tabs, each with its count. */
+.mtabs { display: flex; gap: 4px; padding: 4px 10px 8px; border-bottom: 1px solid var(--bd); }
+.mtab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: none;
+  color: var(--mut);
+  font-size: 12px;
+  font-weight: 500;
+}
+.mtab:hover { color: var(--fg); background: rgba(255, 255, 255, 0.05); }
+.mtab .n { font-variant-numeric: tabular-nums; opacity: 0.8; }
+.mtab.on { background: rgba(255, 255, 255, 0.08); color: var(--fg); }
+.mwin .list { padding-top: 4px; }
+.mwin .empty { padding: 14px; color: var(--mut); font-size: 12px; }
+.uitem.on { background: var(--ac-w); }
+
+/* The access window's parts: a head with the access label, a body, a foot
+   with the address. Glyphs are stroked, the way the panel's icons are. */
+.mwin svg.gl { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mwin .wh { display: flex; align-items: center; gap: 8px; padding: 14px 16px 10px; }
+.mwin .wh b { flex: 1; font-size: 14px; font-weight: 600; }
+.mwin .wb { display: flex; flex-direction: column; gap: 12px; padding: 0 16px 14px; }
+.mwin .wf { display: flex; align-items: center; gap: 8px; padding: 10px 12px 10px 16px; border-top: 1px solid var(--bd); }
+.mwin .wf .addr { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--mut); font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.mwin .ah { font-size: 11px; font-weight: 600; color: var(--mut); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: -6px; }
+.mwin .sep { height: 1px; margin: 2px -16px; background: var(--bd); }
+.mwin .mute { margin: 0; color: var(--mut); font-size: 12px; }
+.chip { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); color: var(--mut); font-size: 11.5px; font-weight: 500; }
+.chip svg.gl { width: 12px; height: 12px; }
+.chip.lit { background: var(--ac-w); color: var(--ac-lit); }
+.arow { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.arow .grow { flex: 1; min-width: 0; }
+.mwin .sl, .srow .sl { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.sl small { color: var(--mut); font-size: 11.5px; }
+
+/* Inputs: a well that may hold a role button on its right. */
+.mwin .field { display: flex; align-items: center; flex: 1; min-width: 0; height: 34px; border-radius: 9px; background: var(--in); border: 1px solid var(--bd); }
+.mwin .field:focus-within { border-color: var(--bd-lit); }
+.mwin .field input { flex: 1; min-width: 0; height: 100%; padding: 0 10px; border: 0; outline: 0; background: none; color: var(--fg); font: inherit; font-size: 12.5px; }
+.mwin input.pw { flex: 1; min-width: 0; height: 30px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--bd); background: var(--in); color: var(--fg); font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.mwin input::placeholder { color: var(--mut); }
+.mwin input.pw:focus-visible { outline: 2px solid var(--ac-lit); outline-offset: 1px; }
+
+/* Buttons. */
+.ab { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 8px; background: rgba(255, 255, 255, 0.08); font-size: 12.5px; font-weight: 500; white-space: nowrap; transition: background-color 0.15s var(--ease); }
+.ab:hover { background: rgba(255, 255, 255, 0.14); }
+.ab:active { transform: scale(0.97); }
+.ab.go { background: var(--ac); color: var(--ac-fg); }
+.ab.go:hover { background: color-mix(in srgb, var(--ac) 85%, white); }
+.ab.go.wide { width: 100%; justify-content: center; height: 34px; }
+.ab.quiet, .ab.x { background: none; color: var(--mut); }
+.ab.quiet:hover, .ab.x:hover { color: var(--fg); background: rgba(255, 255, 255, 0.07); }
+.ib { background: none; width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; color: var(--mut); }
+.ib:hover { background: rgba(255, 255, 255, 0.08); color: var(--fg); }
+
+/* The choice button and its list, fixed on the screen above the window. */
+.ch { background: none; display: inline-flex; align-items: center; gap: 3px; height: 28px; padding: 0 6px 0 8px; border-radius: 7px; color: var(--fg); font-size: 12.5px; white-space: nowrap; transition: background-color 0.15s var(--ease); }
+.ch:hover, .ch[aria-expanded="true"] { background: rgba(255, 255, 255, 0.07); }
+.ch svg.gl { width: 13px; height: 13px; color: var(--mut); }
+.ch.lead { font-weight: 500; margin-left: -8px; }
+.ch.end { margin-left: auto; }
+.field .ch.in { height: 100%; border-radius: 0 8px 8px 0; border-left: 1px solid var(--bd); color: var(--mut); font-size: 12px; }
+.chl { pointer-events: auto; position: fixed; z-index: 7; min-width: 180px; padding: 4px; border-radius: 10px; background: var(--bg-solid); color: var(--fg); box-shadow: 0 0 0 1px var(--edge), var(--sh); font-size: 13px; animation: pop-in 0.16s var(--ease) both; }
+.chi { background: none; display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 8px; border-radius: 6px; text-align: left; color: var(--fg); }
+.chi:hover, .chi:focus-visible { background: rgba(255, 255, 255, 0.07); outline: none; }
+.chi > svg.gl { width: 16px; height: 16px; color: var(--mut); }
+.chl svg.gl { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.chw { display: flex; flex-direction: column; white-space: nowrap; }
+.chw small { color: var(--mut); font-size: 11.5px; }
+.chi .tick { display: grid; margin-left: auto; padding-left: 16px; visibility: hidden; color: var(--ac-lit); }
+.chi .tick svg.gl { width: 16px; height: 16px; }
+.chi[aria-checked="true"] .tick { visibility: visible; }
+.chi.bad, .chi.bad > svg.gl { color: var(--bad); }
+.chs { height: 1px; margin: 4px; background: var(--bd); }
+
+/* Who opens the site: the value and the role by link on one line, a meaning under it. */
+.ga { display: flex; flex-direction: column; gap: 6px; }
+.gline { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.gv { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.gv svg.gl { color: var(--mut); }
+.mwin .note { display: flex; align-items: flex-start; gap: 8px; margin: 0; color: var(--mut); font-size: 12px; }
+.mwin .note svg.gl { margin-top: 2px; }
+.mwin .pr { color: var(--mut); font-size: 12.5px; white-space: nowrap; }
+.mwin .pr.end { margin-left: auto; }
+
+/* Switches, and the password nested under "anyone with the link". */
+.srow { display: flex; align-items: center; gap: 10px; }
+.sw { position: relative; width: 28px; height: 16px; flex: none; border-radius: 999px; background: rgba(255, 255, 255, 0.18); transition: background-color 0.2s var(--ease); }
+.sw::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 999px; background: #fff; transition: transform 0.2s var(--ease); }
+.sw[aria-checked="true"] { background: var(--ac); }
+.sw[aria-checked="true"]::after { transform: translateX(12px); }
+.sw[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; }
+.sw:focus-visible { outline: 2px solid var(--ac-lit); outline-offset: 2px; }
+.nest { display: flex; flex-direction: column; gap: 8px; padding-left: 12px; border-left: 2px solid var(--bd); }
+.pwbox { display: flex; align-items: center; gap: 4px; height: 30px; padding: 0 4px 0 10px; border-radius: 8px; background: var(--in); border: 1px solid var(--bd); font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.pwbox span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+/* People: an initials avatar, the name over the email, the role on the right. */
+.people { display: flex; flex-direction: column; gap: 8px; }
+.person { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.person .av { width: 26px; height: 26px; flex: none; display: grid; place-items: center; border-radius: 999px; background: var(--ac-w); color: var(--ac-lit); font-size: 11px; font-weight: 600; }
+.person .av.ghost { background: rgba(255, 255, 255, 0.06); color: var(--mut); border: 1px dashed var(--edge); }
+.person .who { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+.person .who b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.person .who small { color: var(--mut); font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.person .who small.sent { color: #f2c26b; }
+
+/* An undecided request: amber, above the list. */
+.rq { display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 8px 12px; border-radius: 10px; background: rgba(242, 194, 107, 0.1); border: 1px solid rgba(242, 194, 107, 0.3); }
+.rq p { margin: 0; }
+.rq .ch { margin-left: -8px; }
+.req .sent { color: var(--mut); font-size: 12px; }
+.mwin .err { margin: 0 16px 12px; font-size: 12px; color: var(--bad); }
+.mwin > .err:only-child { margin: 14px 16px; }
+.people .ask, .req + .ask, .arow + .ask { margin-top: 0; }

@@ -1,0 +1,5 @@
+# Test-run configuration. The preload wires runtime stand-ins for the two imports
+# that only exist at build time (`server-only` and the Lingui core macro), so a
+# server module can be imported by a test at all — see tests/helpers/preload.ts.
+[test]
+preload = ["./tests/helpers/preload.ts"]

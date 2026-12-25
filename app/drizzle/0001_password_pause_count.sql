@@ -1,0 +1,1 @@
+ALTER TABLE "password_attempt" ADD COLUMN "pauses" integer DEFAULT 0 NOT NULL;

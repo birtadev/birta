@@ -1,0 +1,82 @@
+/* The tabs of the new-remark window and what sits on them, and the change
+   a thread shows under its first message. Its own file because widget.css is at the
+   per-file line cap; lib/review/asset.ts joins the two into the one stylesheet. */
+
+input, select { font: inherit; }
+input:focus-visible,
+select:focus-visible { outline: 2px solid var(--ac-lit); outline-offset: 1px; }
+
+.tabs { display: flex; gap: 2px; margin: -2px 0 9px; }
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  background: none;
+  color: var(--mut);
+  transition: background-color 0.16s var(--ease), color 0.16s var(--ease);
+}
+.tab:hover { background: rgba(255, 255, 255, 0.06); color: var(--fg); }
+.tab.on { background: rgba(255, 255, 255, 0.1); color: var(--fg); font-weight: 500; }
+.tab:disabled { cursor: default; }
+/* One mark for a change on either tab, the same dot, no count. */
+.tab .mk.dot { width: 5px; height: 5px; border-radius: 50%; background: var(--ac-lit); }
+.tab .mk.bad { color: var(--bad); font-weight: 700; }
+
+button.rs {
+  padding: 4px 8px;
+  border-radius: 7px;
+  font-size: 12px;
+  color: var(--mut);
+  background: rgba(255, 255, 255, 0.06);
+}
+.tp button.rs { margin-top: 7px; }
+button.rs:hover { background: rgba(255, 255, 255, 0.1); color: var(--fg); }
+
+.stp { display: grid; gap: 5px; max-height: 46vh; overflow: auto; overscroll-behavior: contain; }
+.sr { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 8px; font-size: 12px; }
+.sr .sl { color: var(--mut); }
+.sr .sc { display: flex; align-items: center; gap: 4px; }
+.sr input[type="text"],
+.sr select {
+  box-sizing: border-box;
+  width: 104px;
+  padding: 4px 6px;
+  background: var(--in);
+  color: var(--fg);
+  border: 1px solid var(--bd);
+  border-radius: 7px;
+  font-size: 12px;
+}
+.sr input[size="4"] { width: 46px; }
+/* The picker is the way most people set a colour: a swatch big enough to be seen as
+   one, ringed so a dark colour still reads on the dark window, and a transparent one
+   drawn as the usual checkerboard rather than as black. */
+.sr input[type="color"] {
+  box-sizing: border-box;
+  width: 26px;
+  height: 26px;
+  padding: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 7px;
+  background: var(--in);
+  cursor: pointer;
+}
+.sr input[type="color"]:hover { border-color: rgba(255, 255, 255, 0.5); }
+.sr input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+.sr input[type="color"]::-webkit-color-swatch { border: 0; border-radius: 4px; }
+.sr input[type="color"]::-moz-color-swatch { border: 0; border-radius: 4px; }
+.sr input[type="color"].none {
+  background: repeating-conic-gradient(#bbb 0 25%, #fff 0 50%) 50% / 10px 10px content-box;
+}
+.sr input[type="color"].none::-webkit-color-swatch { opacity: 0; }
+.sr input[type="color"].none::-moz-color-swatch { opacity: 0; }
+.sr.bad input[type="text"],
+.sr.bad select { border-color: var(--bad); }
+.sr.bad .sl { color: var(--bad); }
+
+.chg { margin-top: 6px; font-size: 12px; line-height: 1.5; }
+.chg .ch { color: var(--mut); margin-top: 4px; }
+.chg .cv { padding-left: 10px; white-space: pre-wrap; overflow-wrap: anywhere; }

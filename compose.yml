@@ -1,0 +1,57 @@
+# An instance on this machine: the application, its database and its file storage.
+# `make up` starts it at http://localhost:3000. To open it to other people, put a server
+# with HTTPS in front: docs/deploy.md.
+#
+# Settings are in .env (see .env.example); `make up` creates it with fresh secrets.
+
+services:
+  app:
+    build: app
+    image: birta
+    env_file: .env
+    ports:
+      # Only this machine: from outside, people come through a server in front.
+      - "127.0.0.1:${APP_PORT:?set APP_PORT in .env}:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+      storage:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "bun", "-e", "process.exit((await fetch('http://127.0.0.1:3000/api/health')).ok ? 0 : 1)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+    restart: unless-stopped
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: birta
+      POSTGRES_DB: birta
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      # Over TCP: while the image prepares a new database it answers on the socket only.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "birta"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # Versity S3 Gateway keeps objects as files in the volume; a bucket is a folder.
+  storage:
+    image: versity/versitygw:v1.12.0
+    entrypoint: ["sh", "-c", "mkdir -p /data/sites /data/sources && exec versitygw posix /data"]
+    environment:
+      ROOT_ACCESS_KEY: ${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID in .env}
+      ROOT_SECRET_KEY: ${S3_SECRET_ACCESS_KEY:?set S3_SECRET_ACCESS_KEY in .env}
+      VGW_FSYNC: "true"
+    volumes:
+      - storage:/data
+    restart: unless-stopped
+
+volumes:
+  db:
+  storage:

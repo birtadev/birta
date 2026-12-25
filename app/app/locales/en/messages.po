@@ -1,0 +1,3010 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-09 16:03+0500\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: @lingui/cli\n"
+
+#. placeholder {0}: event.count
+#: app/app/projects/[slug]/events-feed.tsx:111
+msgid "{0, plural, one {# lead} other {# leads}} through <0/>"
+msgstr "{0, plural, one {# lead} other {# leads}} through <0/>"
+
+#. placeholder {0}: event.count
+#: app/app/projects/[slug]/events-feed.tsx:122
+msgid "{0, plural, one {# message} other {# messages}} on <0/>"
+msgstr "{0, plural, one {# message} other {# messages}} on <0/>"
+
+#. placeholder {0}: version.remarks.length
+#. placeholder {1}: version.version
+#: lib/email/remarks-digest.ts:84
+msgid "{0, plural, one {# message} other {# messages}} on v{1}"
+msgstr "{0, plural, one {# message} other {# messages}} on v{1}"
+
+#. placeholder {0}: bucket.visitors
+#: app/app/projects/[slug]/analytics-card.tsx:74
+msgid "{0, plural, one {# visitor} other {# visitors}}"
+msgstr "{0, plural, one {# visitor} other {# visitors}}"
+
+#. placeholder {0}: elapsed.value
+#: app/app/projects/[slug]/draft-card.tsx:56
+msgid "{0, plural, one {edited # day ago} other {edited # days ago}}"
+msgstr "{0, plural, one {edited # day ago} other {edited # days ago}}"
+
+#. placeholder {0}: elapsed.value
+#: app/app/projects/[slug]/draft-card.tsx:54
+msgid "{0, plural, one {edited # hour ago} other {edited # hours ago}}"
+msgstr "{0, plural, one {edited # hour ago} other {edited # hours ago}}"
+
+#. placeholder {0}: elapsed.value
+#: app/app/projects/[slug]/draft-card.tsx:51
+msgid "{0, plural, one {edited # minute ago} other {edited # minutes ago}}"
+msgstr "{0, plural, one {edited # minute ago} other {edited # minutes ago}}"
+
+#. placeholder {0}: form.fields.length
+#: app/app/projects/[slug]/forms/page.tsx:195
+msgid "{0, plural, one {field} other {fields}}"
+msgstr "{0, plural, one {field} other {fields}}"
+
+#. placeholder {0}: required.length
+#: app/app/projects/[slug]/forms/page.tsx:199
+msgid "{0, plural, one {required} other {required}}"
+msgstr "{0, plural, one {required} other {required}}"
+
+#. placeholder {0}: megabytesUsed(usedBytes)
+#. placeholder {1}: megabytes(allowanceBytes)
+#: app/app/projects/[slug]/settings/page.tsx:110
+msgid "{0} of {1} MB"
+msgstr "{0} of {1} MB"
+
+#. placeholder {0}: sites.used
+#. placeholder {1}: sites.limit
+#: app/app/projects/new/page.tsx:73
+msgid "{0} of {1} projects are in use — that is as many as an account may have. "
+"The projects you have keep working and can still be published to."
+msgstr "{0} of {1} projects are in use — that is as many as an account may "
+"have. The projects you have keep working and can still be published to."
+
+#. placeholder {0}: own.email
+#: app/app/projects/new/create-access-fields.tsx:188
+msgid "{0}: that is your own email. The project is yours already; remove it to "
+"go on."
+msgstr "{0}: that is your own email. The project is yours already; remove it to "
+"go on."
+
+#: lib/email/leads-digest.ts:77
+msgid "{count, plural, one {A new lead} other {# new leads}} on {projectName}"
+msgstr "{count, plural, one {A new lead} other {# new leads}} on {projectName}"
+
+#: lib/email/remarks-digest.ts:72
+msgid "{count, plural, one {A new message} other {# new messages}} on "
+"{projectName}"
+msgstr "{count, plural, one {A new message} other {# new messages}} on "
+"{projectName}"
+
+#: app/app/projects/[slug]/forms/page.tsx:152
+msgid "{count, plural, one {lead} other {leads}}"
+msgstr "{count, plural, one {lead} other {leads}}"
+
+#: lib/email/leads-digest.ts:74
+msgid "{count, plural, one {New lead} other {# new leads}} · {projectName}"
+msgstr "{count, plural, one {New lead} other {# new leads}} · {projectName}"
+
+#: components/ui/count-badge.tsx:32
+msgid "{count, plural, one {new lead} other {new leads}}"
+msgstr "{count, plural, one {new lead} other {new leads}}"
+
+#: lib/email/remarks-digest.ts:69
+msgid "{count, plural, one {New message} other {# new messages}} · "
+"{projectName}"
+msgstr "{count, plural, one {New message} other {# new messages}} · "
+"{projectName}"
+
+#: app/app/admin/list-controls.tsx:57
+msgid "{first}–{last} of {total}"
+msgstr "{first}–{last} of {total}"
+
+#: lib/email/project-access.ts:78
+msgid "{invitedBy} invited you to {projectName}"
+msgstr "{invitedBy} invited you to {projectName}"
+
+#: lib/email/project-access.ts:81
+msgid "{invitedBy} invited you to {projectName} on {productName}. Your role: "
+"{role}."
+msgstr "{invitedBy} invited you to {projectName} on {productName}. Your role: "
+"{role}."
+
+#: app/app/projects/[slug]/versions/page.tsx:61
+msgid "{openRemarks, plural, one {# remark} other {# remarks}}"
+msgstr "{openRemarks, plural, one {# remark} other {# remarks}}"
+
+#. placeholder {0}: roleLabel(i18n, input.currentRole)
+#: lib/email/project-access.ts:112
+msgid "{requester} asks for a different role in {projectName}: now {0}, asks "
+"for {requested}."
+msgstr "{requester} asks for a different role in {projectName}: now {0}, asks "
+"for {requested}."
+
+#: lib/email/project-access.ts:106
+msgid "{requester} asks for access to {projectName}"
+msgstr "{requester} asks for access to {projectName}"
+
+#: lib/email/project-access.ts:110
+msgid "{requester} asks for access to {projectName}: {requested}."
+msgstr "{requester} asks for access to {projectName}: {requested}."
+
+#: app/app/files/tag-editor.tsx:65
+msgid "{TAG_LENGTH_MAX} characters at most"
+msgstr "{TAG_LENGTH_MAX} characters at most"
+
+#: app/app/projects/[slug]/leads/page.tsx:133
+msgid "{unread, plural, one {# new} other {# new}}"
+msgstr "{unread, plural, one {# new} other {# new}}"
+
+#: components/account-menu.tsx:101
+msgid "{unread, plural, one {# unread reply} other {# unread replies}}"
+msgstr "{unread, plural, one {# unread reply} other {# unread replies}}"
+
+#: app/app/projects/[slug]/events-feed.tsx:149
+msgid "<0/> published"
+msgstr "<0/> published"
+
+#. placeholder {0}: event.description
+#: app/app/projects/[slug]/events-feed.tsx:145
+msgid "<0/> published — {0}"
+msgstr "<0/> published — {0}"
+
+#: app/app/projects/[slug]/access-requests.tsx:114
+msgid "<0>{who}</0> asks for access"
+msgstr "<0>{who}</0> asks for access"
+
+#. placeholder {0}: project.liveVersion
+#: app/app/site-facts.tsx:70
+msgid "<0>v{0}</0> · {day}"
+msgstr "<0>v{0}</0> · {day}"
+
+#: app/app/projects/[slug]/analytics-card.tsx:124
+msgid "3 months"
+msgstr "3 months"
+
+#: app/app/files/files-tiles.tsx:61
+#: app/app/projects/[slug]/analytics-card.tsx:125
+msgid "30 days"
+msgstr "30 days"
+
+#: app/app/projects/[slug]/analytics-card.tsx:126
+msgid "7 days"
+msgstr "7 days"
+
+#: app/app/settings/webhook-dialog.tsx:366
+msgid "A form on a site you own or can edit receives a submission"
+msgstr "A form on a site you own or can edit receives a submission"
+
+#: app/app/projects/[slug]/project-title.tsx:99
+#: app/app/projects/new/create-project-form.tsx:99
+msgid "A project name can't contain a web address."
+msgstr "A project name can't contain a web address."
+
+#: lib/review/strings.ts:180
+msgid "A remark is at most {maxLength} characters. Shorten it and send again."
+msgstr "A remark is at most {maxLength} characters. Shorten it and send again."
+
+#: app/app/files/tag-editor.tsx:63
+msgid "A tag can't be empty"
+msgstr "A tag can't be empty"
+
+#: app/app/projects/[slug]/access-card.tsx:57
+msgid "Access"
+msgstr "Access"
+
+#: lib/email/project-access.ts:141
+msgid "Access granted"
+msgstr "Access granted"
+
+#. placeholder {0}: event.member
+#: app/app/projects/[slug]/events-feed.tsx:133
+msgid "Access granted to {0}"
+msgstr "Access granted to {0}"
+
+#: app/app/projects/[slug]/access-general.tsx:41
+#: lib/review/strings.ts:124
+msgid "Access is managed by the project's owner."
+msgstr "Access is managed by the project's owner."
+
+#: lib/email/project-access.ts:107
+msgid "Access request"
+msgstr "Access request"
+
+#: app/oauth/consent/consent-form.tsx:113
+msgid "Access will be sent to <0>{redirectHost}</0>"
+msgstr "Access will be sent to <0>{redirectHost}</0>"
+
+#: app/app/files/files-table.tsx:193
+msgid "Actions"
+msgstr "Actions"
+
+#: app/app/admin/people/[id]/person-actions.tsx:103
+msgctxt "record menu"
+msgid "Actions"
+msgstr "Actions"
+
+#. placeholder {0}: project.name
+#: app/app/files/row-menu.tsx:50
+msgid "Actions for {0}"
+msgstr "Actions for {0}"
+
+#: app/app/projects/[slug]/domain-card.tsx:281
+msgid "Active · secured"
+msgstr "Active · secured"
+
+#: app/app/files/tag-editor.tsx:189
+#: app/app/files/tag-editor.tsx:190
+msgid "Add a tag…"
+msgstr "Add a tag…"
+
+#: app/app/projects/[slug]/domain-card.tsx:327
+msgid "Add one of these records at your domain provider so the domain points to "
+"us, then verify:"
+msgstr "Add one of these records at your domain provider so the domain points "
+"to us, then verify:"
+
+#: app/app/settings/webhooks-section.tsx:82
+msgid "Add webhook"
+msgstr "Add webhook"
+
+#: app/app/admin/people/[id]/projects-table.tsx:27
+msgctxt "projects column"
+msgid "Address"
+msgstr "Address"
+
+#: app/app/admin/admin-band.tsx:20
+#: components/account-menu.tsx:125
+msgid "Admin"
+msgstr "Admin"
+
+#: app/app/admin/page.tsx:97
+#: app/app/admin/people/[id]/record-marks.tsx:14
+msgctxt "account mark"
+msgid "Admin"
+msgstr "Admin"
+
+#: lib/email/remarks-digest.ts:74
+#: lib/review/strings.ts:52
+msgid "agent"
+msgstr "agent"
+
+#: lib/email/remarks-digest.ts:75
+#: lib/review/strings.ts:53
+msgid "Agent"
+msgstr "Agent"
+
+#: app/app/admin/people/[id]/agents-table.tsx:22
+msgctxt "agents column"
+msgid "Agent"
+msgstr "Agent"
+
+#: lib/review/strings.ts:58
+msgid "Agents"
+msgstr "Agents"
+
+#: lib/review/change.ts:47
+msgid "Align"
+msgstr "Align"
+
+#: app/app/admin/slices.tsx:14
+msgctxt "people slice"
+msgid "All"
+msgstr "All"
+
+#: app/app/projects/[slug]/leads/form-filter.tsx:43
+#: app/app/projects/[slug]/leads/form-filter.tsx:59
+msgid "All forms"
+msgstr "All forms"
+
+#: app/app/projects/[slug]/leads/[id]/page.tsx:54
+msgid "All leads"
+msgstr "All leads"
+
+#: app/app/projects/new/create-project-form.tsx:112
+msgid "All projects an account may have are in use. Nothing was created."
+msgstr "All projects an account may have are in use. Nothing was created."
+
+#: app/app/projects/[slug]/events-feed.tsx:217
+msgid "All versions"
+msgstr "All versions"
+
+#: app/oauth/consent/consent-form.tsx:153
+msgid "Allow"
+msgstr "Allow"
+
+#: app/app/projects/[slug]/settings/page.tsx:117
+msgid "Almost no space left — the next publish may not go through."
+msgstr "Almost no space left — the next publish may not go through."
+
+#. placeholder {0}: megabytesUsed(usedBytes)
+#. placeholder {1}: megabytes(allowanceBytes)
+#: app/app/projects/[slug]/layout.tsx:177
+msgid "Almost no space left: {0} of {1} MB used. The next publish may not go "
+"through."
+msgstr "Almost no space left: {0} of {1} MB used. The next publish may not go "
+"through."
+
+#: app/app/admin/create-account-dialog.tsx:95
+msgid "An <0>account</0> with this email already exists."
+msgstr "An <0>account</0> with this email already exists."
+
+#: lib/email/invite.ts:16
+msgid "An account in {productName} has been created for you. Open the link to "
+"sign in."
+msgstr "An account in {productName} has been created for you. Open the link to "
+"sign in."
+
+#: app/app/projects/new/create-access-fields.tsx:193
+msgid "An email with no account here yet gets an invitation; the role starts "
+"when they first sign in."
+msgstr "An email with no account here yet gets an invitation; the role starts "
+"when they first sign in."
+
+#: app/app/settings/webhook-dialog.tsx:310
+msgid "Any of my agents"
+msgstr "Any of my agents"
+
+#: app/app/projects/access-controls.tsx:25
+#: lib/review/strings.ts:126
+msgid "Anyone with the link"
+msgstr "Anyone with the link"
+
+#: app/app/projects/access-controls.tsx:215
+#: lib/review/strings.ts:123
+msgid "Anyone with the link opens the site without signing in."
+msgstr "Anyone with the link opens the site without signing in."
+
+#: app/app/projects/new/create-access-fields.tsx:107
+msgid "Anyone with the link. You can add a password later in Settings."
+msgstr "Anyone with the link. You can add a password later in Settings."
+
+#: lib/review/strings.ts:142
+msgid "asks for access"
+msgstr "asks for access"
+
+#: app/app/files/files-table.tsx:177
+msgid "Author"
+msgstr "Author"
+
+#: app/app/projects/[slug]/leads/page.tsx:201
+msgid "Back to the newest"
+msgstr "Back to the newest"
+
+#: extensions/not-found.tsx:20
+msgid "Back to the start"
+msgstr "Back to the start"
+
+#: lib/review/change.ts:43
+msgid "Background"
+msgstr "Background"
+
+#: app/app/admin/people/[id]/ban-controls.tsx:51
+#: app/app/admin/people/[id]/ban-controls.tsx:53
+#: app/app/admin/people/[id]/person-actions.tsx:30
+msgid "Ban"
+msgstr "Ban"
+
+#: app/app/admin/people/[id]/ban-controls.tsx:61
+msgid "Ban {who}? They will lose access to {productName} and their agents, and "
+"all their sites will stop opening."
+msgstr "Ban {who}? They will lose access to {productName} and their agents, and "
+"all their sites will stop opening."
+
+#: app/app/admin/people/[id]/ban-controls.tsx:56
+msgid "Ban {who}? They will lose access to {productName} and their agents, and "
+"all their sites will stop opening. An email will tell them about it."
+msgstr "Ban {who}? They will lose access to {productName} and their agents, and "
+"all their sites will stop opening. An email will tell them about it."
+
+#: app/app/admin/people/[id]/record-marks.tsx:20
+msgid "Ban email not sent"
+msgstr "Ban email not sent"
+
+#: app/app/admin/page.tsx:92
+msgid "Banned"
+msgstr "Banned"
+
+#: app/app/admin/slices.tsx:16
+msgctxt "people slice"
+msgid "Banned"
+msgstr "Banned"
+
+#: app/app/admin/people/[id]/record-marks.tsx:36
+msgid "Banned {day} by {by}"
+msgstr "Banned {day} by {by}"
+
+#: app/app/admin/people/[id]/project-menu.tsx:86
+#: app/app/admin/people/[id]/project-menu.tsx:95
+#: app/app/admin/people/[id]/project-menu.tsx:97
+msgid "Block"
+msgstr "Block"
+
+#: app/app/admin/people/[id]/project-menu.tsx:105
+msgid "Block {name} ({address})? Its site will stop opening, and nobody will be "
+"able to change the project."
+msgstr "Block {name} ({address})? Its site will stop opening, and nobody will "
+"be able to change the project."
+
+#: app/app/admin/people/[id]/project-menu.tsx:100
+msgid "Block {name} ({address})? Its site will stop opening, and nobody will be "
+"able to change the project. The owner will get an email about it."
+msgstr "Block {name} ({address})? Its site will stop opening, and nobody will "
+"be able to change the project. The owner will get an email about it."
+
+#: app/app/admin/people/[id]/projects-table.tsx:77
+msgid "Block email not sent"
+msgstr "Block email not sent"
+
+#: app/app/admin/people/[id]/projects-table.tsx:67
+#: app/app/blocked-mark.tsx:12
+msgid "Blocked"
+msgstr "Blocked"
+
+#: app/app/admin/people/[id]/projects-table.tsx:72
+msgid "Blocked by owner ban"
+msgstr "Blocked by owner ban"
+
+#: lib/review/change.ts:61
+msgid "Bold"
+msgstr "Bold"
+
+#: app/app/projects/[slug]/settings/page.tsx:141
+msgid "Branding on this project"
+msgstr "Branding on this project"
+
+#: lib/review/strings.ts:59
+msgid "built-in"
+msgstr "built-in"
+
+#: app/app/projects/[slug]/versions/page.tsx:116
+msgid "by {author}"
+msgstr "by {author}"
+
+#: app/app/settings/webhooks-section.tsx:89
+msgid "Call your agent the moment you mention it in a thread, or when a form "
+"receives a lead"
+msgstr "Call your agent the moment you mention it in a thread, or when a form "
+"receives a lead"
+
+#: app/app/projects/[slug]/forms/page.tsx:207
+msgid "Can be skipped"
+msgstr "Can be skipped"
+
+#: app/app/shared-mark.tsx:12
+msgid "can comment"
+msgstr "can comment"
+
+#: app/app/projects/access-controls.tsx:19
+#: app/app/role-name.tsx:13
+#: lib/email/project-access.ts:18
+#: lib/review/strings.ts:113
+msgid "Can comment"
+msgstr "Can comment"
+
+#: app/app/shared-mark.tsx:10
+msgid "can edit"
+msgstr "can edit"
+
+#: app/app/projects/access-controls.tsx:19
+#: app/app/role-name.tsx:11
+#: lib/email/project-access.ts:16
+#: lib/review/strings.ts:112
+msgid "Can edit"
+msgstr "Can edit"
+
+#: app/app/shared-mark.tsx:14
+msgid "can view"
+msgstr "can view"
+
+#: app/app/projects/access-controls.tsx:19
+#: app/app/role-name.tsx:15
+#: lib/email/project-access.ts:20
+#: lib/review/strings.ts:114
+msgid "Can view"
+msgstr "Can view"
+
+#: app/app/admin/confirm-dialog.tsx:82
+#: app/app/admin/create-account-dialog.tsx:112
+#: app/app/files/files-list.tsx:423
+#: app/app/projects/[slug]/access-people.tsx:371
+#: app/app/projects/[slug]/access-requests.tsx:133
+#: app/app/projects/[slug]/delete-project-button.tsx:94
+#: app/app/projects/[slug]/domain-card.tsx:409
+#: app/app/projects/[slug]/draft-actions.tsx:144
+#: app/app/projects/[slug]/leads/[id]/delete-lead-button.tsx:98
+#: app/app/projects/[slug]/project-title.tsx:136
+#: app/app/projects/[slug]/rollback-button.tsx:104
+#: lib/review/strings.ts:25
+msgid "Cancel"
+msgstr "Cancel"
+
+#: lib/review/change.ts:65
+msgid "Center"
+msgstr "Center"
+
+#: app/oauth/consent/consent-form.tsx:128
+msgid "Change and publish"
+msgstr "Change and publish"
+
+#: app/login/code-step.tsx:97
+msgid "Change email"
+msgstr "Change email"
+
+#: app/app/projects/[slug]/access-general.tsx:187
+#: lib/review/strings.ts:130
+msgid "Change the password"
+msgstr "Change the password"
+
+#: app/oauth/consent/consent-form.tsx:156
+msgid "Changed your mind?"
+msgstr "Changed your mind?"
+
+#: app/login/first-launch-form.tsx:37
+msgid "Check the email and the password."
+msgstr "Check the email and the password."
+
+#: lib/review/strings.ts:201
+msgid "Choose a role."
+msgstr "Choose a role."
+
+#: components/connect-block.tsx:28
+msgid "Choose the tool you use to create pages."
+msgstr "Choose the tool you use to create pages."
+
+#: app/app/files/files-list.tsx:265
+msgid "Clear selection"
+msgstr "Clear selection"
+
+#: lib/review/strings.ts:21
+msgid "Click anything on the page to leave a remark"
+msgstr "Click anything on the page to leave a remark"
+
+#: lib/review/strings.ts:62
+msgctxt "mention list key hint"
+msgid "close"
+msgstr "close"
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:91
+#: app/app/admin/people/[id]/password-control.tsx:121
+#: components/connect-window.tsx:27
+#: lib/review/strings.ts:37
+msgid "Close"
+msgstr "Close"
+
+#: lib/review/strings.ts:92
+msgid "Comment"
+msgstr "Comment"
+
+#: app/oauth/consent/consent-form.tsx:106
+msgid "Connect {chat} to your projects?"
+msgstr "Connect {chat} to your projects?"
+
+#: app/app/projects/[slug]/settings/page.tsx:179
+msgid "Connect an agent"
+msgstr "Connect an agent"
+
+#: app/app/projects/[slug]/settings/page.tsx:182
+msgid "Connect another coding agent or chat to update this project."
+msgstr "Connect another coding agent or chat to update this project."
+
+#: app/app/projects/[slug]/domain-card.tsx:168
+msgid "Connect domain"
+msgstr "Connect domain"
+
+#: components/connect-block.tsx:25
+#: components/connect-item.tsx:16
+#: components/connect-window.tsx:23
+msgid "Connect your agent"
+msgstr "Connect your agent"
+
+#: app/app/admin/people/[id]/agents-table.tsx:23
+msgctxt "agents column"
+msgid "Connected"
+msgstr "Connected"
+
+#: app/app/admin/people/[id]/agents-table.tsx:13
+msgid "Connected agents"
+msgstr "Connected agents"
+
+#: app/oauth/consent/consent-form.tsx:95
+msgid "Connection request not found"
+msgstr "Connection request not found"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:29
+msgid "consent"
+msgstr "consent"
+
+#: app/login/email-step.tsx:257
+#: app/login/first-launch-form.tsx:98
+msgid "Continue"
+msgstr "Continue"
+
+#: app/login/email-step.tsx:104
+msgid "Continue with {ownProviderName}"
+msgstr "Continue with {ownProviderName}"
+
+#: app/login/email-step.tsx:95
+msgid "Continue with GitHub"
+msgstr "Continue with GitHub"
+
+#: app/login/email-step.tsx:86
+msgid "Continue with Google"
+msgstr "Continue with Google"
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:88
+#: app/app/admin/people/[id]/password-control.tsx:113
+#: app/app/files/copy-link.tsx:72
+#: app/app/files/row-menu.tsx:97
+#: components/connect-block.tsx:81
+msgid "Copied"
+msgstr "Copied"
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:88
+#: app/app/admin/people/[id]/password-control.tsx:113
+#: app/app/projects/[slug]/domain-card.tsx:467
+#: components/connect-block.tsx:81
+msgid "Copy"
+msgstr "Copy"
+
+#: app/app/files/copy-link.tsx:120
+#: app/app/files/copy-link.tsx:121
+#: app/app/files/row-menu.tsx:97
+#: app/app/projects/[slug]/access-card.tsx:157
+#: app/app/projects/[slug]/versions/copy-link-button.tsx:43
+#: lib/review/strings.ts:146
+msgid "Copy link"
+msgstr "Copy link"
+
+#: app/app/projects/[slug]/access-general.tsx:184
+#: lib/review/strings.ts:148
+msgid "Copy the password"
+msgstr "Copy the password"
+
+#: components/connect-block.tsx:79
+msgid "Copy: {label}"
+msgstr "Copy: {label}"
+
+#: lib/review/change.ts:50
+msgid "Corner radius"
+msgstr "Corner radius"
+
+#: app/app/projects/[slug]/access-requests.tsx:95
+#: app/app/projects/[slug]/access-requests.tsx:97
+msgid "Could not answer the request. Please try again."
+msgstr "Could not answer the request. Please try again."
+
+#: app/app/projects/[slug]/access-general.tsx:151
+#: app/app/projects/[slug]/access-general.tsx:154
+msgid "Could not change the password. Please try again."
+msgstr "Could not change the password. Please try again."
+
+#: app/app/projects/[slug]/access-people.tsx:208
+#: app/app/projects/[slug]/access-people.tsx:211
+msgid "Could not change the role. Please try again."
+msgstr "Could not change the role. Please try again."
+
+#: app/app/projects/[slug]/mark-switch.tsx:43
+#: app/app/projects/[slug]/mark-switch.tsx:49
+msgid "Could not change this setting. Please try again."
+msgstr "Could not change this setting. Please try again."
+
+#: app/app/projects/[slug]/access-general.tsx:75
+#: app/app/projects/[slug]/access-general.tsx:77
+msgid "Could not change this. Please try again."
+msgstr "Could not change this. Please try again."
+
+#: app/app/projects/[slug]/domain-card.tsx:231
+#: app/app/projects/[slug]/domain-card.tsx:233
+msgid "Could not check the domain. Please try again."
+msgstr "Could not check the domain. Please try again."
+
+#: app/app/projects/[slug]/domain-card.tsx:118
+#: app/app/projects/[slug]/domain-card.tsx:137
+msgid "Could not connect the domain. Please try again."
+msgstr "Could not connect the domain. Please try again."
+
+#: app/app/admin/create-account-dialog.tsx:68
+#: app/app/admin/create-account-dialog.tsx:70
+msgid "Could not create the account. Please try again."
+msgstr "Could not create the account. Please try again."
+
+#: app/app/projects/new/create-project-form.tsx:128
+#: app/app/projects/new/create-project-form.tsx:191
+msgid "Could not create the project. Please try again."
+msgstr "Could not create the project. Please try again."
+
+#: app/app/projects/[slug]/leads/[id]/delete-lead-button.tsx:42
+#: app/app/projects/[slug]/leads/[id]/delete-lead-button.tsx:44
+msgid "Could not delete the lead. Please try again."
+msgstr "Could not delete the lead. Please try again."
+
+#: app/app/projects/[slug]/delete-project-button.tsx:39
+#: app/app/projects/[slug]/delete-project-button.tsx:41
+msgid "Could not delete the project. Please try again."
+msgstr "Could not delete the project. Please try again."
+
+#: app/app/settings/webhook-dialog.tsx:145
+msgid "Could not delete. Please try again"
+msgstr "Could not delete. Please try again"
+
+#: app/app/projects/[slug]/draft-actions.tsx:61
+#: app/app/projects/[slug]/draft-actions.tsx:67
+msgid "Could not discard the draft. Please try again."
+msgstr "Could not discard the draft. Please try again."
+
+#: app/app/projects/[slug]/domain-card.tsx:250
+#: app/app/projects/[slug]/domain-card.tsx:252
+msgid "Could not disconnect the domain. Please try again."
+msgstr "Could not disconnect the domain. Please try again."
+
+#: app/app/admin/people/[id]/ban-controls.tsx:34
+#: app/app/admin/people/[id]/invite-link-control.tsx:31
+#: app/app/admin/people/[id]/password-control.tsx:36
+#: app/app/admin/people/[id]/project-menu.tsx:40
+msgid "Could not do this. Please try again."
+msgstr "Could not do this. Please try again."
+
+#: app/app/projects/[slug]/access-people.tsx:343
+#: app/app/projects/[slug]/access-people.tsx:345
+msgid "Could not leave the project. Please try again."
+msgstr "Could not leave the project. Please try again."
+
+#: app/app/projects/[slug]/events-feed.tsx:294
+msgid "Could not load earlier events. Reload the page to try again."
+msgstr "Could not load earlier events. Reload the page to try again."
+
+#: app/app/projects/[slug]/analytics-card.tsx:179
+msgid "Could not load statistics. Please try again."
+msgstr "Could not load statistics. Please try again."
+
+#: app/app/admin/list-controls.tsx:100
+msgid "Could not load this. Refresh the page to try again."
+msgstr "Could not load this. Refresh the page to try again."
+
+#: app/app/projects/[slug]/draft-actions.tsx:60
+#: app/app/projects/[slug]/draft-actions.tsx:66
+msgid "Could not publish the draft. Please try again."
+msgstr "Could not publish the draft. Please try again."
+
+#: app/app/settings/webhook-dialog.tsx:189
+msgid "Could not reach the address"
+msgstr "Could not reach the address"
+
+#: app/app/projects/new/create-project-form.tsx:117
+msgid "Could not read that list of emails."
+msgstr "Could not read that list of emails."
+
+#: app/app/projects/[slug]/project-title.tsx:100
+#: app/app/projects/[slug]/project-title.tsx:102
+msgid "Could not rename the project. Please try again."
+msgstr "Could not rename the project. Please try again."
+
+#: app/app/projects/[slug]/rollback-button.tsx:40
+#: app/app/projects/[slug]/rollback-button.tsx:42
+msgid "Could not restore the version. Please try again."
+msgstr "Could not restore the version. Please try again."
+
+#: app/set-password/set-password-form.tsx:44
+#: app/set-password/set-password-form.tsx:46
+msgid "Could not save the password. Please try again."
+msgstr "Could not save the password. Please try again."
+
+#: app/oauth/consent/consent-form.tsx:87
+msgid "Could not save your answer. Ask the chat to connect again."
+msgstr "Could not save your answer. Ask the chat to connect again."
+
+#: app/app/settings/webhook-dialog.tsx:123
+#: app/app/settings/webhook-dialog.tsx:125
+#: app/app/settings/webhooks-section.tsx:69
+msgid "Could not save. Please try again"
+msgstr "Could not save. Please try again"
+
+#: app/app/projects/[slug]/access-people.tsx:62
+#: app/app/projects/[slug]/access-people.tsx:77
+msgid "Could not send the invitation. Please try again."
+msgstr "Could not send the invitation. Please try again."
+
+#: app/access/[host]/request-form.tsx:59
+#: app/access/[host]/request-form.tsx:61
+#: app/app/projects/[slug]/access-requests.tsx:182
+#: app/app/projects/[slug]/access-requests.tsx:184
+msgid "Could not send the request. Please try again."
+msgstr "Could not send the request. Please try again."
+
+#: app/login/login-form.tsx:131
+msgid "Could not sign in with {ownProviderName}. Please try again."
+msgstr "Could not sign in with {ownProviderName}. Please try again."
+
+#: app/login/login-form.tsx:135
+msgid "Could not sign in with {ownProviderName}. Try again, or sign in with a "
+"code."
+msgstr "Could not sign in with {ownProviderName}. Try again, or sign in with a "
+"code."
+
+#: app/login/login-form.tsx:130
+msgid "Could not sign in with GitHub. Please try again."
+msgstr "Could not sign in with GitHub. Please try again."
+
+#: app/login/login-form.tsx:134
+msgid "Could not sign in with GitHub. Try again, or sign in with a code."
+msgstr "Could not sign in with GitHub. Try again, or sign in with a code."
+
+#: app/login/login-form.tsx:132
+msgid "Could not sign in with Google. Please try again."
+msgstr "Could not sign in with Google. Please try again."
+
+#: app/login/login-form.tsx:136
+msgid "Could not sign in with Google. Try again, or sign in with a code."
+msgstr "Could not sign in with Google. Try again, or sign in with a code."
+
+#: app/access/[host]/request-form.tsx:80
+#: components/use-sign-out.ts:41
+msgid "Could not sign out. Please try again."
+msgstr "Could not sign out. Please try again."
+
+#: app/app/projects/[slug]/access-people.tsx:226
+#: app/app/projects/[slug]/access-people.tsx:228
+msgid "Could not take the access away. Please try again."
+msgstr "Could not take the access away. Please try again."
+
+#: app/app/files/copy-link.tsx:78
+msgid "Couldn't copy"
+msgstr "Couldn't copy"
+
+#: app/app/files/files-list.tsx:313
+msgid "Couldn't delete"
+msgstr "Couldn't delete"
+
+#: app/app/files/error.tsx:12
+msgid "Couldn't load files"
+msgstr "Couldn't load files"
+
+#: app/app/files/tag-editor.tsx:60
+msgid "Couldn't save tags"
+msgstr "Couldn't save tags"
+
+#: app/app/admin/create-account-dialog.tsx:79
+#: app/app/admin/create-account-dialog.tsx:81
+#: app/app/admin/create-account-dialog.tsx:115
+msgid "Create account"
+msgstr "Create account"
+
+#: app/app/files/files-list.tsx:236
+#: app/app/projects/new/create-project-form.tsx:382
+#: app/app/projects/new/page.tsx:58
+#: app/app/projects/new/page.tsx:62
+msgid "Create file"
+msgstr "Create file"
+
+#: app/login/first-launch-form.tsx:57
+msgid "Create the admin account"
+msgstr "Create the admin account"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:23
+msgid "date"
+msgstr "date"
+
+#: app/app/projects/[slug]/access-requests.tsx:130
+#: app/app/projects/[slug]/access-requests.tsx:140
+#: lib/email/project-access.ts:123
+#: lib/review/strings.ts:145
+msgid "Decline"
+msgstr "Decline"
+
+#: app/app/projects/[slug]/access-requests.tsx:127
+msgid "Decline the request?"
+msgstr "Decline the request?"
+
+#: app/app/files/files-list.tsx:262
+#: app/app/files/files-list.tsx:426
+#: app/app/files/row-menu.tsx:108
+#: app/app/projects/[slug]/delete-project-button.tsx:91
+#: app/app/projects/[slug]/leads/[id]/delete-lead-button.tsx:90
+#: app/app/settings/webhook-dialog.tsx:392
+#: lib/review/strings.ts:31
+msgid "Delete"
+msgstr "Delete"
+
+#: app/app/projects/[slug]/delete-project-button.tsx:82
+msgid "Delete {name} for good? The site stops opening, its address can never be "
+"used again, and the leads it received are deleted with it."
+msgstr "Delete {name} for good? The site stops opening, its address can never "
+"be used again, and the leads it received are deleted with it."
+
+#. placeholder {0}: confirming?.length ?? 0
+#: app/app/files/files-list.tsx:413
+msgid "Delete files: {0}?"
+msgstr "Delete files: {0}?"
+
+#: app/app/settings/webhook-dialog.tsx:392
+msgid "Delete for good?"
+msgstr "Delete for good?"
+
+#: app/app/projects/[slug]/leads/[id]/delete-lead-button.tsx:63
+msgid "Delete lead"
+msgstr "Delete lead"
+
+#: app/app/projects/[slug]/delete-project-button.tsx:63
+#: app/app/projects/[slug]/page.tsx:84
+#: app/app/projects/[slug]/settings/page.tsx:197
+msgid "Delete project"
+msgstr "Delete project"
+
+#: app/app/projects/[slug]/leads/[id]/delete-lead-button.tsx:79
+msgid "Delete this lead for good? You cannot get it back."
+msgstr "Delete this lead for good? You cannot get it back."
+
+#: lib/review/strings.ts:35
+msgid "Delete this message?"
+msgstr "Delete this message?"
+
+#: lib/review/strings.ts:36
+msgid "Delete this remark? The whole thread and its pin go with it."
+msgstr "Delete this remark? The whole thread and its pin go with it."
+
+#: app/app/projects/[slug]/leads/form-filter.tsx:70
+msgid "deleted"
+msgstr "deleted"
+
+#: lib/email/template.ts:43
+msgid "Didn't request this? You can safely ignore this email."
+msgstr "Didn't request this? You can safely ignore this email."
+
+#: app/app/projects/[slug]/draft-actions.tsx:92
+#: app/app/projects/[slug]/draft-actions.tsx:133
+#: lib/review/strings.ts:44
+msgid "Discard"
+msgstr "Discard"
+
+#: app/app/projects/[slug]/draft-actions.tsx:113
+msgid "Discard this draft? Its edits are gone for good, its address stops "
+"opening, and the live site does not change. Threads stay in the project."
+msgstr "Discard this draft? Its edits are gone for good, its address stops "
+"opening, and the live site does not change. Threads stay in the "
+"project."
+
+#: lib/review/strings.ts:42
+msgid "Discard this edit?"
+msgstr "Discard this edit?"
+
+#: lib/review/strings.ts:41
+msgid "Discard this remark?"
+msgstr "Discard this remark?"
+
+#: app/app/projects/[slug]/domain-card.tsx:402
+msgid "Disconnect"
+msgstr "Disconnect"
+
+#: app/app/projects/[slug]/domain-card.tsx:390
+msgid "Disconnect domain"
+msgstr "Disconnect domain"
+
+#: app/app/projects/[slug]/domain-card.tsx:424
+msgid "Disconnect this domain? The site stops opening on it and the domain is "
+"freed."
+msgstr "Disconnect this domain? The site stops opening on it and the domain is "
+"freed."
+
+#: components/account-menu.tsx:130
+msgid "Docs"
+msgstr "Docs"
+
+#: app/app/projects/[slug]/domain-card.tsx:71
+msgid "Domain"
+msgstr "Domain"
+
+#: app/oauth/consent/consent-form.tsx:158
+msgid "Don’t allow"
+msgstr "Don’t allow"
+
+#: lib/review/strings.ts:28
+msgid "Done"
+msgstr "Done"
+
+#: app/app/projects/[slug]/versions/page.tsx:134
+msgid "Download"
+msgstr "Download"
+
+#: app/app/files/file-parts.tsx:44
+#: app/app/projects/[slug]/draft-card.tsx:77
+msgid "Draft"
+msgstr "Draft"
+
+#: app/app/settings/webhooks-section.tsx:110
+#: lib/review/strings.ts:30
+msgid "Edit"
+msgstr "Edit"
+
+#: app/oauth/consent/consent-form.tsx:130
+msgid "Edit site files, publish them to the internet and roll them back. Delete "
+"versions, files and lead forms. Answer, close and reopen review remarks."
+msgstr "Edit site files, publish them to the internet and roll them back. "
+"Delete versions, files and lead forms. Answer, close and reopen review "
+"remarks."
+
+#: lib/review/strings.ts:32
+msgid "edited"
+msgstr "edited"
+
+#: app/app/projects/[slug]/draft-card.tsx:49
+msgid "edited just now"
+msgstr "edited just now"
+
+#: app/app/projects/access-controls.tsx:32
+#: lib/review/strings.ts:118
+msgid "Edits, publishes, reads leads"
+msgstr "Edits, publishes, reads leads"
+
+#: lib/review/strings.ts:67
+msgid "Element not on this version"
+msgstr "Element not on this version"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:17
+msgid "email"
+msgstr "email"
+
+#: app/app/admin/create-account-dialog.tsx:91
+#: app/app/admin/create-account-dialog.tsx:91
+#: app/login/first-launch-form.tsx:69
+msgid "Email"
+msgstr "Email"
+
+#: app/login/email-step.tsx:238
+#: app/login/email-step.tsx:239
+#: app/login/password-step.tsx:59
+#: app/login/password-step.tsx:60
+msgid "Email address"
+msgstr "Email address"
+
+#: app/app/projects/[slug]/access-people.tsx:99
+msgid "Email of the person to invite"
+msgstr "Email of the person to invite"
+
+#: app/app/projects/new/create-access-fields.tsx:164
+msgid "Email to invite"
+msgstr "Email to invite"
+
+#: app/app/admin/page.tsx:45
+msgid "Email, project or domain"
+msgstr "Email, project or domain"
+
+#: app/app/projects/new/create-access-fields.tsx:165
+msgid "Email, then Enter"
+msgstr "Email, then Enter"
+
+#: app/app/settings/webhook-dialog.tsx:71
+msgid "Enter a name"
+msgstr "Enter a name"
+
+#: app/app/projects/[slug]/project-title.tsx:97
+#: app/app/projects/new/create-project-form.tsx:98
+msgid "Enter a name of up to {MAX_NAME_LENGTH} characters."
+msgstr "Enter a name of up to {MAX_NAME_LENGTH} characters."
+
+#: app/app/settings/webhook-dialog.tsx:75
+msgid "Enter a public https:// address"
+msgstr "Enter a public https:// address"
+
+#: app/app/projects/new/create-project-form.tsx:246
+msgid "Enter an address."
+msgstr "Enter an address."
+
+#: app/app/admin/create-account-dialog.tsx:92
+#: app/app/projects/[slug]/access-people.tsx:60
+#: lib/review/strings.ts:199
+msgid "Enter an email."
+msgstr "Enter an email."
+
+#: app/login/code-step.tsx:42
+msgid "Enter the code"
+msgstr "Enter the code"
+
+#: app/app/projects/[slug]/events-feed.tsx:209
+#: app/app/settings/webhook-dialog.tsx:273
+msgid "Events"
+msgstr "Events"
+
+#: app/app/settings/webhook-dialog.tsx:351
+msgid "Every message I write"
+msgstr "Every message I write"
+
+#: app/app/projects/[slug]/leads/page.tsx:138
+msgid "Everything visitors sent through the forms on your site. Opening a lead "
+"marks it as seen."
+msgstr "Everything visitors sent through the forms on your site. Opening a lead "
+"marks it as seen."
+
+#: lib/email/template.ts:41
+msgid "Expires in {minutes, plural, one {# minute} other {# minutes}}."
+msgstr "Expires in {minutes, plural, one {# minute} other {# minutes}}."
+
+#: app/app/files/files-table.tsx:149
+msgid "Files, as a table"
+msgstr "Files, as a table"
+
+#: app/app/files/tag-editor.tsx:251
+msgid "Filter by {tag}"
+msgstr "Filter by {tag}"
+
+#: app/app/files/files-list.tsx:247
+#: app/app/files/files-list.tsx:248
+msgid "Find a file or tag…"
+msgstr "Find a file or tag…"
+
+#: lib/review/strings.ts:110
+msgid "First the button offers to sign in, then brings you back to this window. "
+"The owner will choose the role."
+msgstr "First the button offers to sign in, then brings you back to this "
+"window. The owner will choose the role."
+
+#: lib/review/strings.ts:196
+msgid "Fix the marked values on the Style tab."
+msgstr "Fix the marked values on the Style tab."
+
+#: lib/review/change.ts:44
+msgid "Font size"
+msgstr "Font size"
+
+#: app/app/projects/[slug]/domain-card.tsx:334
+msgid "for a root domain"
+msgstr "for a root domain"
+
+#: app/app/projects/[slug]/domain-card.tsx:335
+msgid "for a subdomain"
+msgstr "for a subdomain"
+
+#: app/app/projects/new/create-access-fields.tsx:195
+msgid "For an email with no account here yet, the role starts when they first "
+"sign in."
+msgstr "For an email with no account here yet, the role starts when they first "
+"sign in."
+
+#: app/app/projects/[slug]/leads/form-filter.tsx:37
+msgid "Form"
+msgstr "Form"
+
+#: app/app/projects/[slug]/tabs-nav.tsx:34
+msgid "Forms"
+msgstr "Forms"
+
+#: app/app/admin/people/[id]/password-control.tsx:76
+#: app/app/admin/people/[id]/password-control.tsx:78
+#: app/app/admin/people/[id]/person-actions.tsx:24
+msgid "Generate a new one"
+msgstr "Generate a new one"
+
+#: app/app/admin/people/[id]/password-control.tsx:77
+msgid "Generate a new password? The current one stops working at once."
+msgstr "Generate a new password? The current one stops working at once."
+
+#: app/app/admin/create-account-dialog.tsx:107
+msgid "Generate a password"
+msgstr "Generate a password"
+
+#: app/app/admin/people/[id]/person-actions.tsx:22
+msgid "Generate password"
+msgstr "Generate password"
+
+#: app/oauth/consent/consent-form.tsx:139
+msgid "Give people access to your projects or take it away, and choose who may "
+"open version links. Connect and disconnect your own domains."
+msgstr "Give people access to your projects or take it away, and choose who may "
+"open version links. Connect and disconnect your own domains."
+
+#: lib/review/strings.ts:73
+msgid "Go to the newer version"
+msgstr "Go to the newer version"
+
+#: app/app/projects/[slug]/access-requests.tsx:143
+#: lib/review/strings.ts:144
+msgid "Grant"
+msgstr "Grant"
+
+#: lib/email/project-access.ts:122
+msgid "Grant access"
+msgstr "Grant access"
+
+#: lib/email/project-access.ts:114
+msgid "Grant access with a role of your choice, or decline, in the project's "
+"access settings."
+msgstr "Grant access with a role of your choice, or decline, in the project's "
+"access settings."
+
+#: lib/review/strings.ts:48
+msgid "guest"
+msgstr "guest"
+
+#: app/app/files/section-title.tsx:9
+#: app/app/projects/[slug]/layout.tsx:110
+#: app/app/projects/new/page.tsx:52
+msgid "Home"
+msgstr "Home"
+
+#: components/connect-block.tsx:51
+msgid "How to connect"
+msgstr "How to connect"
+
+#: app/app/projects/[slug]/domain-card.tsx:98
+msgid "How to connect your domain"
+msgstr "How to connect your domain"
+
+#: app/app/projects/[slug]/layout.tsx:162
+#: app/banned/ban-page.tsx:26
+msgid "If you believe this is a mistake, contact your administrator."
+msgstr "If you believe this is a mistake, contact your administrator."
+
+#: app/banned/ban-page.tsx:28
+msgid "If you believe this is a mistake, write to {link}."
+msgstr "If you believe this is a mistake, write to {link}."
+
+#: app/app/projects/[slug]/layout.tsx:164
+msgid "If you believe this is a mistake, write to <0>{supportEmail}</0>."
+msgstr "If you believe this is a mistake, write to <0>{supportEmail}</0>."
+
+#: app/app/settings/webhook-dialog.tsx:286
+msgid "In your projects and projects shared with you"
+msgstr "In your projects and projects shared with you"
+
+#: lib/review/strings.ts:61
+msgctxt "mention list key hint"
+msgid "insert"
+msgstr "insert"
+
+#: components/connect-block.tsx:37
+msgid "Install the plugin in your terminal"
+msgstr "Install the plugin in your terminal"
+
+#: app/app/projects/[slug]/access-people.tsx:106
+#: lib/review/strings.ts:136
+msgid "Invite"
+msgstr "Invite"
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:65
+msgid "Invite link"
+msgstr "Invite link"
+
+#: app/app/projects/new/create-access-fields.tsx:117
+msgid "Invite people"
+msgstr "Invite people"
+
+#: app/app/projects/[slug]/access-people.tsx:305
+#: lib/review/strings.ts:138
+msgid "invite sent"
+msgstr "invite sent"
+
+#: app/app/projects/[slug]/access-people.tsx:305
+#: lib/review/strings.ts:139
+msgid "invited"
+msgstr "invited"
+
+#: app/app/projects/access-controls.tsx:25
+#: lib/review/strings.ts:125
+msgid "Invited only"
+msgstr "Invited only"
+
+#: app/oauth/consent/consent-form.tsx:107
+msgid "It will work in {productName} on your behalf."
+msgstr "It will work in {productName} on your behalf."
+
+#: lib/email/project-blocked.ts:29
+msgid "Its site no longer opens. If you believe this is a mistake, contact your "
+"administrator."
+msgstr "Its site no longer opens. If you believe this is a mistake, contact "
+"your administrator."
+
+#: lib/email/project-blocked.ts:30
+msgid "Its site no longer opens. If you believe this is a mistake, write to "
+"{supportEmail}."
+msgstr "Its site no longer opens. If you believe this is a mistake, write to "
+"{supportEmail}."
+
+#: lib/review/change.ts:67
+msgid "Justify"
+msgstr "Justify"
+
+#: lib/review/strings.ts:43
+msgid "Keep"
+msgstr "Keep"
+
+#: app/app/settings/webhook-dialog.tsx:241
+msgid "Key"
+msgstr "Key"
+
+#: app/app/admin/people/[id]/agents-table.tsx:24
+msgctxt "agents column"
+msgid "Last call"
+msgstr "Last call"
+
+#: app/app/settings/webhooks-section.tsx:101
+msgid "Last delivery failed"
+msgstr "Last delivery failed"
+
+#: app/app/admin/people/[id]/projects-table.tsx:29
+msgctxt "projects column"
+msgid "Last published"
+msgstr "Last published"
+
+#: app/login/email-step.tsx:51
+msgid "Last used"
+msgstr "Last used"
+
+#: app/app/projects/[slug]/forms/page.tsx:238
+msgid "Lead forms"
+msgstr "Lead forms"
+
+#: app/app/projects/[slug]/leads/page.tsx:129
+#: app/app/projects/[slug]/tabs-nav.tsx:37
+msgid "Leads"
+msgstr "Leads"
+
+#: app/app/projects/[slug]/access-people.tsx:368
+msgid "Leave"
+msgstr "Leave"
+
+#: app/app/projects/[slug]/access-people.tsx:356
+msgid "Leave project"
+msgstr "Leave project"
+
+#: app/app/projects/[slug]/access-people.tsx:364
+msgid "Leave this project? Only its owner can give the access back."
+msgstr "Leave this project? Only its owner can give the access back."
+
+#: app/app/projects/access-controls.tsx:33
+#: lib/review/strings.ts:119
+msgid "Leaves and answers remarks"
+msgstr "Leaves and answers remarks"
+
+#: lib/review/change.ts:64
+msgid "Left"
+msgstr "Left"
+
+#: app/app/admin/people/[id]/person-actions.tsx:32
+msgid "Lift ban"
+msgstr "Lift ban"
+
+#: app/app/projects/[slug]/settings/page.tsx:88
+msgid "Limits on this project"
+msgstr "Limits on this project"
+
+#: lib/review/change.ts:46
+msgid "Line height"
+msgstr "Line height"
+
+#: app/app/files/copy-link.tsx:82
+#: app/app/files/files-table.tsx:189
+#: app/app/projects/[slug]/access-card.tsx:144
+msgid "Link"
+msgstr "Link"
+
+#: lib/review/strings.ts:99
+msgctxt "review menu access label"
+msgid "Link"
+msgstr "Link"
+
+#: app/app/projects/[slug]/versions/copy-link-button.tsx:43
+#: lib/review/strings.ts:147
+msgid "Link copied"
+msgstr "Link copied"
+
+#: app/app/files/files-list.tsx:269
+msgid "List shape"
+msgstr "List shape"
+
+#: app/app/projects/[slug]/versions/page.tsx:110
+msgid "Live"
+msgstr "Live"
+
+#: app/app/projects/[slug]/analytics-card.tsx:175
+#: app/app/projects/[slug]/events-feed.tsx:305
+msgid "Loading…"
+msgstr "Loading…"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:15
+msgid "long text"
+msgstr "long text"
+
+#: app/app/projects/new/create-project-form.tsx:247
+msgid "Lowercase latin letters, digits and hyphens."
+msgstr "Lowercase latin letters, digits and hyphens."
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:70
+msgid "Mail is not set up here. Send this link to {who} yourself."
+msgstr "Mail is not set up here. Send this link to {who} yourself."
+
+#: lib/review/strings.ts:96
+msgid "Make your own page"
+msgstr "Make your own page"
+
+#: app/oauth/consent/consent-form.tsx:137
+msgid "Manage access"
+msgstr "Manage access"
+
+#: lib/review/change.ts:49
+msgid "Margin"
+msgstr "Margin"
+
+#: app/app/projects/new/create-project-form.tsx:282
+msgid "Maria's Bakery"
+msgstr "Maria's Bakery"
+
+#: app/app/projects/[slug]/forms/page.tsx:205
+msgid "Must be filled in"
+msgstr "Must be filled in"
+
+#: app/app/settings/webhook-dialog.tsx:284
+msgid "My message in a thread"
+msgstr "My message in a thread"
+
+#: app/app/settings/webhooks-section.tsx:44
+msgid "My messages: all"
+msgstr "My messages: all"
+
+#: app/app/settings/webhooks-section.tsx:48
+msgid "My messages: mentions of {names}"
+msgstr "My messages: mentions of {names}"
+
+#: app/app/settings/webhooks-section.tsx:45
+msgid "My messages: mentions of my agents"
+msgstr "My messages: mentions of my agents"
+
+#: app/app/files/section-title.tsx:11
+msgid "My projects"
+msgstr "My projects"
+
+#: app/app/files/files-table.tsx:174
+#: app/app/settings/webhook-dialog.tsx:219
+msgid "Name"
+msgstr "Name"
+
+#: app/app/projects/new/create-project-form.tsx:115
+msgid "Name at most {MAX_CREATE_EMAILS} emails at once. Nothing was created."
+msgstr "Name at most {MAX_CREATE_EMAILS} emails at once. Nothing was created."
+
+#: app/app/projects/[slug]/access-people.tsx:101
+#: lib/review/strings.ts:135
+msgid "name@example.com"
+msgstr "name@example.com"
+
+#: app/app/admin/people/[id]/agents-table.tsx:32
+msgid "Never called"
+msgstr "Never called"
+
+#: app/app/projects/[slug]/leads/page.tsx:61
+msgid "new"
+msgstr "new"
+
+#: app/app/admin/people/[id]/person-actions.tsx:28
+msgid "New invite link"
+msgstr "New invite link"
+
+#: app/app/settings/webhook-dialog.tsx:364
+#: app/app/settings/webhooks-section.tsx:51
+msgid "New lead"
+msgstr "New lead"
+
+#: app/set-password/set-password-form.tsx:69
+#: app/set-password/set-password-form.tsx:70
+#: lib/review/strings.ts:129
+msgid "New password"
+msgstr "New password"
+
+#: lib/review/strings.ts:87
+msgid "New style"
+msgstr "New style"
+
+#: lib/review/change.ts:147
+msgid "New style: {names}"
+msgstr "New style: {names}"
+
+#: lib/review/strings.ts:86
+msgid "New text"
+msgstr "New text"
+
+#. placeholder {0}: change.text
+#: lib/review/change.ts:145
+msgid "New text: {0}"
+msgstr "New text: {0}"
+
+#: app/app/admin/list-controls.tsx:43
+msgid "Next"
+msgstr "Next"
+
+#: app/app/files/files-list.tsx:393
+msgid "Next page"
+msgstr "Next page"
+
+#: app/app/projects/[slug]/leads/[id]/lead-value.tsx:27
+#: lib/email/leads-digest.ts:46
+msgid "no"
+msgstr "no"
+
+#: app/oauth/consent/consent-form.tsx:96
+msgid "No access was granted. Ask the chat to connect again."
+msgstr "No access was granted. Ask the chat to connect again."
+
+#: app/app/projects/new/create-project-form.tsx:106
+msgid "No address can be built from that name. Type one yourself."
+msgstr "No address can be built from that name. Type one yourself."
+
+#: app/app/admin/people/[id]/agents-table.tsx:17
+msgid "No agents connected."
+msgstr "No agents connected."
+
+#: lib/email/leads-digest.ts:89
+#: lib/email/leads-digest.ts:107
+msgid "No fields were filled in."
+msgstr "No fields were filled in."
+
+#: app/app/projects/[slug]/forms/page.tsx:253
+msgid "No forms yet — the ones your agent adds will show up here."
+msgstr "No forms yet — the ones your agent adds will show up here."
+
+#: app/app/projects/[slug]/leads/page.tsx:218
+msgid "No leads came through this form yet."
+msgstr "No leads came through this form yet."
+
+#: app/app/projects/[slug]/forms/page.tsx:138
+msgid "no leads yet"
+msgstr "no leads yet"
+
+#: app/app/projects/[slug]/leads/page.tsx:209
+msgid "No leads yet — they arrive when a visitor sends one of the forms your "
+"agent declared on the Forms tab."
+msgstr "No leads yet — they arrive when a visitor sends one of the forms your "
+"agent declared on the Forms tab."
+
+#: app/app/projects/[slug]/draft-card.tsx:96
+msgid "No note about this round of edits"
+msgstr "No note about this round of edits"
+
+#: app/app/admin/page.tsx:68
+msgid "No one found."
+msgstr "No one found."
+
+#: app/app/admin/people/[id]/record-marks.tsx:56
+msgid "No password"
+msgstr "No password"
+
+#: app/app/admin/people/[id]/projects-table.tsx:21
+msgid "No projects."
+msgstr "No projects."
+
+#: lib/review/strings.ts:103
+msgid "No threads here yet."
+msgstr "No threads here yet."
+
+#: app/app/projects/[slug]/versions/page.tsx:77
+msgid "No versions yet — publish the project and it will appear here."
+msgstr "No versions yet — publish the project and it will appear here."
+
+#: app/app/files/files-tiles.tsx:71
+msgid "No visitors yet"
+msgstr "No visitors yet"
+
+#: app/app/projects/[slug]/analytics-card.tsx:188
+msgid "No visits yet — once people open your published site, they will show up "
+"here."
+msgstr "No visits yet — once people open your published site, they will show up "
+"here."
+
+#: app/app/projects/[slug]/access-general.tsx:87
+#: lib/review/strings.ts:132
+msgid "Not available while only invited people can open the site."
+msgstr "Not available while only invited people can open the site."
+
+#: app/app/projects/[slug]/access-general.tsx:89
+#: lib/review/strings.ts:133
+msgid "Not available with a password."
+msgstr "Not available with a password."
+
+#. placeholder {0}: failure.count
+#: app/app/files/files-list.tsx:315
+msgid "Not deleted: {0}"
+msgstr "Not deleted: {0}"
+
+#: app/app/projects/[slug]/draft-card.tsx:82
+msgid "Not on your site yet — the address goes on serving the published version "
+"until you publish this. Open it to look and to leave remarks; the "
+"changes themselves are made by whoever is building the site."
+msgstr "Not on your site yet — the address goes on serving the published "
+"version until you publish this. Open it to look and to leave remarks; "
+"the changes themselves are made by whoever is building the site."
+
+#: app/app/files/file-parts.tsx:55
+msgid "Not on your site yet. Publish the draft and the numbers will appear "
+"here."
+msgstr "Not on your site yet. Publish the draft and the numbers will appear "
+"here."
+
+#: app/app/projects/[slug]/project-switcher.tsx:74
+msgid "Not published yet"
+msgstr "Not published yet"
+
+#: app/app/admin/people/[id]/projects-table.tsx:92
+msgctxt "admin project"
+msgid "Not published yet"
+msgstr "Not published yet"
+
+#: app/app/projects/[slug]/leads/page.tsx:199
+msgid "Nothing earlier here."
+msgstr "Nothing earlier here."
+
+#: app/app/files/files-list.tsx:336
+msgid "Nothing found"
+msgstr "Nothing found"
+
+#: app/app/files/files-section.tsx:30
+msgid "Nothing shared with you yet"
+msgstr "Nothing shared with you yet"
+
+#: app/app/projects/[slug]/events-feed.tsx:228
+msgid "Nothing yet — publish the project and its story will start here."
+msgstr "Nothing yet — publish the project and its story will start here."
+
+#. placeholder {0}: roles[request.currentRole]
+#: app/app/projects/[slug]/access-requests.tsx:120
+msgid "now: {0}"
+msgstr "now: {0}"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:21
+msgid "number"
+msgstr "number"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:25
+msgid "one of several"
+msgstr "one of several"
+
+#: app/app/projects/access-controls.tsx:34
+#: lib/review/strings.ts:120
+msgid "Only opens the site and versions"
+msgstr "Only opens the site and versions"
+
+#: app/app/projects/access-controls.tsx:211
+#: lib/review/strings.ts:121
+msgid "Only people on the list open the site, after signing in."
+msgstr "Only people on the list open the site, after signing in."
+
+#: lib/review/strings.ts:184
+msgid "Only the author can change this message."
+msgstr "Only the author can change this message."
+
+#: app/app/settings/webhook-dialog.tsx:299
+msgid "Only when I mention my agent"
+msgstr "Only when I mention my agent"
+
+#: app/app/projects/new/create-access-fields.tsx:109
+msgid "Only you and the people you invite."
+msgstr "Only you and the people you invite."
+
+#: app/app/files/file-parts.tsx:76
+#: app/app/files/row-menu.tsx:66
+#: lib/visibility/screens.ts:111
+msgid "Open"
+msgstr "Open"
+
+#: lib/review/strings.ts:64
+msgctxt "review agent answer action"
+msgid "Open"
+msgstr "Open"
+
+#: lib/review/strings.ts:101
+msgctxt "review thread tab"
+msgid "Open"
+msgstr "Open"
+
+#: app/app/projects/[slug]/layout.tsx:149
+msgid "Open draft"
+msgstr "Open draft"
+
+#: lib/email/remarks-digest.ts:76
+msgid "Open for remarks"
+msgstr "Open for remarks"
+
+#: app/app/projects/[slug]/layout.tsx:135
+msgid "Open site"
+msgstr "Open site"
+
+#: lib/email/leads-digest.ts:79
+msgid "Open the lead"
+msgstr "Open the lead"
+
+#: lib/email/project-access.ts:86
+#: lib/email/project-access.ts:143
+#: lib/visibility/screens.ts:128
+msgid "Open the project"
+msgstr "Open the project"
+
+#: app/app/projects/[slug]/page.tsx:154
+msgid "Open the site to look at it and leave remarks, as your role allows."
+msgstr "Open the site to look at it and leave remarks, as your role allows."
+
+#: app/app/projects/[slug]/versions/page.tsx:128
+msgid "Open version"
+msgstr "Open version"
+
+#: app/app/projects/[slug]/domain-card.tsx:152
+msgid "Open your site on your own domain instead of the standard address."
+msgstr "Open your site on your own domain instead of the standard address."
+
+#: app/app/projects/access-controls.tsx:213
+#: lib/review/strings.ts:122
+msgid "Opened by link and password. People on the list need no password."
+msgstr "Opened by link and password. People on the list need no password."
+
+#: app/app/projects/new/create-access-fields.tsx:119
+#: app/app/settings/webhook-dialog.tsx:243
+msgid "optional"
+msgstr "optional"
+
+#: app/login/email-step.tsx:117
+msgid "or"
+msgstr "or"
+
+#: app/app/projects/[slug]/settings/page.tsx:144
+msgid "Our branding on the published site: a small line saying it was made with "
+"us. It is set per project, so your other projects keep theirs."
+msgstr "Our branding on the published site: a small line saying it was made "
+"with us. It is set per project, so your other projects keep theirs."
+
+#: app/app/projects/[slug]/tabs-nav.tsx:43
+msgid "Overview"
+msgstr "Overview"
+
+#: lib/review/strings.ts:81
+msgid "Own value"
+msgstr "Own value"
+
+#: app/app/projects/[slug]/access-people.tsx:275
+#: lib/review/strings.ts:115
+msgid "owner"
+msgstr "owner"
+
+#: app/app/role-name.tsx:9
+msgid "Owner"
+msgstr "Owner"
+
+#: lib/review/change.ts:48
+msgid "Padding"
+msgstr "Padding"
+
+#: extensions/not-found.tsx:17
+msgid "Page not found"
+msgstr "Page not found"
+
+#: app/app/files/files-list.tsx:368
+msgid "Pages"
+msgstr "Pages"
+
+#: app/app/admin/people/[id]/password-control.tsx:99
+#: app/app/projects/[slug]/access-card.tsx:137
+#: app/app/projects/[slug]/access-general.tsx:176
+#: app/login/first-launch-form.tsx:84
+#: app/login/password-step.tsx:74
+#: app/login/password-step.tsx:75
+#: lib/visibility/screens.ts:106
+#: lib/visibility/screens.ts:106
+msgid "Password"
+msgstr "Password"
+
+#: lib/review/strings.ts:100
+#: lib/review/strings.ts:128
+msgctxt "review menu access label"
+msgid "Password"
+msgstr "Password"
+
+#: lib/review/strings.ts:149
+msgid "Password copied"
+msgstr "Password copied"
+
+#: app/app/projects/[slug]/access-general.tsx:205
+msgid "Password for the project"
+msgstr "Password for the project"
+
+#: app/app/admin/people/[id]/record-marks.tsx:57
+msgid "Password issued"
+msgstr "Password issued"
+
+#: app/app/admin/people/[id]/record-marks.tsx:61
+msgid "Password issued {day} by {by}"
+msgstr "Password issued {day} by {by}"
+
+#: app/login/password-step.tsx:45
+msgid "Password sign-in"
+msgstr "Password sign-in"
+
+#. placeholder {0}: tool.label
+#: components/connect-block.tsx:41
+msgid "Paste this to {0}"
+msgstr "Paste this to {0}"
+
+#: app/app/admin/admin-band.tsx:25
+#: app/app/admin/people/[id]/page.tsx:60
+#: app/app/projects/[slug]/access-card.tsx:69
+msgid "People"
+msgstr "People"
+
+#: app/app/projects/[slug]/analytics-card.tsx:160
+msgid "Period"
+msgstr "Period"
+
+#: app/app/admin/page.tsx:75
+msgctxt "people column"
+msgid "Person"
+msgstr "Person"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:19
+msgid "phone"
+msgstr "phone"
+
+#: lib/review/strings.ts:83
+msgid "Pick a color"
+msgstr "Pick a color"
+
+#: app/app/settings/webhook-dialog.tsx:81
+msgid "Pick at least one agent"
+msgstr "Pick at least one agent"
+
+#: app/app/settings/webhook-dialog.tsx:79
+msgid "Pick at least one event"
+msgstr "Pick at least one event"
+
+#: app/app/settings/webhook-dialog.tsx:225
+msgid "POST to"
+msgstr "POST to"
+
+#: app/app/admin/list-controls.tsx:35
+msgid "Previous"
+msgstr "Previous"
+
+#: app/app/files/files-list.tsx:373
+msgid "Previous page"
+msgstr "Previous page"
+
+#: app/app/projects/[slug]/access-card.tsx:129
+#: lib/review/strings.ts:97
+msgid "Private"
+msgstr "Private"
+
+#: app/app/admin/people/[id]/projects-table.tsx:26
+msgctxt "projects column"
+msgid "Project"
+msgstr "Project"
+
+#: lib/review/strings.ts:106
+msgid "Project access"
+msgstr "Project access"
+
+#: app/app/admin/people/[id]/project-menu.tsx:68
+#: app/app/admin/people/[id]/projects-table.tsx:31
+msgid "Project actions"
+msgstr "Project actions"
+
+#: app/app/projects/[slug]/page.tsx:151
+#: app/app/projects/new/create-project-form.tsx:292
+msgid "Project address"
+msgstr "Project address"
+
+#: components/icon-picker.tsx:37
+#: components/icon-picker.tsx:48
+msgid "Project icon"
+msgstr "Project icon"
+
+#: app/app/projects/[slug]/project-title.tsx:120
+#: app/app/projects/new/create-project-form.tsx:270
+msgid "Project name"
+msgstr "Project name"
+
+#: app/app/projects/[slug]/tabs-nav.tsx:51
+msgid "Project sections"
+msgstr "Project sections"
+
+#: app/app/admin/people/[id]/projects-table.tsx:17
+msgid "Projects"
+msgstr "Projects"
+
+#: app/app/admin/page.tsx:76
+msgctxt "people column"
+msgid "Projects"
+msgstr "Projects"
+
+#: app/oauth/consent/consent-form.tsx:121
+msgid "Projects, versions, files, settings, visitor stats and the leads your "
+"forms collect."
+msgstr "Projects, versions, files, settings, visitor stats and the leads your "
+"forms collect."
+
+#: app/app/projects/[slug]/draft-actions.tsx:89
+#: app/app/projects/[slug]/draft-actions.tsx:133
+msgid "Publish"
+msgstr "Publish"
+
+#: app/app/projects/[slug]/draft-actions.tsx:118
+msgid "Publish this draft? Your site address will serve it right away, and it "
+"becomes the newest version in the history."
+msgstr "Publish this draft? Your site address will serve it right away, and it "
+"becomes the newest version in the history."
+
+#: app/app/projects/[slug]/versions/page.tsx:100
+msgid "Published without a note"
+msgstr "Published without a note"
+
+#: app/app/projects/[slug]/settings/page.tsx:187
+msgid "Read the guide"
+msgstr "Read the guide"
+
+#: app/app/files/error.tsx:15
+msgid "Refresh"
+msgstr "Refresh"
+
+#: lib/review/change.ts:59
+msgid "Regular"
+msgstr "Regular"
+
+#: lib/review/strings.ts:75
+msgid "Remark"
+msgstr "Remark"
+
+#. placeholder {0}: row.email
+#: app/app/projects/new/create-access-fields.tsx:146
+msgid "Remove {0}"
+msgstr "Remove {0}"
+
+#: app/app/files/files-list.tsx:298
+msgid "Remove {tag} from the filter"
+msgstr "Remove {tag} from the filter"
+
+#: app/app/projects/access-controls.tsx:154
+#: lib/review/strings.ts:140
+msgid "Remove access"
+msgstr "Remove access"
+
+#: app/app/admin/people/[id]/password-control.tsx:84
+#: app/app/admin/people/[id]/password-control.tsx:87
+#: app/app/admin/people/[id]/person-actions.tsx:26
+msgid "Remove password"
+msgstr "Remove password"
+
+#: app/app/files/tag-editor.tsx:163
+msgid "Remove tag {tag}"
+msgstr "Remove tag {tag}"
+
+#: app/app/admin/people/[id]/password-control.tsx:86
+msgid "Remove the password? Signing in with it stops working at once."
+msgstr "Remove the password? Signing in with it stops working at once."
+
+#: app/app/settings/webhook-dialog.tsx:266
+msgid "Remove the saved key"
+msgstr "Remove the saved key"
+
+#: lib/review/strings.ts:141
+msgid "Remove this person's access?"
+msgstr "Remove this person's access?"
+
+#: app/app/projects/[slug]/project-title.tsx:159
+msgid "Rename project"
+msgstr "Rename project"
+
+#: lib/review/strings.ts:34
+msgid "Reopen"
+msgstr "Reopen"
+
+#: app/set-password/set-password-form.tsx:78
+#: app/set-password/set-password-form.tsx:79
+msgid "Repeat the password"
+msgstr "Repeat the password"
+
+#: lib/review/strings.ts:70
+msgid "Replies"
+msgstr "Replies"
+
+#: lib/review/strings.ts:23
+msgid "Reply…"
+msgstr "Reply…"
+
+#: lib/review/strings.ts:56
+msgid "Reply… @ to call an agent"
+msgstr "Reply… @ to call an agent"
+
+#: app/access/[host]/request-form.tsx:108
+msgid "Request access"
+msgstr "Request access"
+
+#: app/app/projects/[slug]/access-requests.tsx:204
+#: lib/review/strings.ts:150
+msgid "Request access to the project"
+msgstr "Request access to the project"
+
+#: lib/email/project-access.ts:154
+msgid "Request declined"
+msgstr "Request declined"
+
+#: app/access/[host]/request-form.tsx:102
+#: app/app/projects/[slug]/access-requests.tsx:196
+#: lib/review/strings.ts:154
+msgid "Request sent."
+msgstr "Request sent."
+
+#: app/access/[host]/request-form.tsx:100
+#: app/app/projects/[slug]/access-requests.tsx:194
+#: lib/review/strings.ts:152
+msgid "Request sent. The owner got an email, and you'll get the answer by "
+"email."
+msgstr "Request sent. The owner got an email, and you'll get the answer by "
+"email."
+
+#: lib/review/strings.ts:80
+msgid "Reset"
+msgstr "Reset"
+
+#: lib/review/strings.ts:33
+msgid "Resolve"
+msgstr "Resolve"
+
+#: lib/review/strings.ts:102
+msgctxt "review thread tab"
+msgid "Resolved"
+msgstr "Resolved"
+
+#: app/app/projects/[slug]/rollback-button.tsx:96
+msgid "Restore"
+msgstr "Restore"
+
+#: lib/review/strings.ts:79
+msgctxt "review text tab"
+msgid "Restore"
+msgstr "Restore"
+
+#: app/app/projects/[slug]/rollback-button.tsx:71
+msgid "Restore this version"
+msgstr "Restore this version"
+
+#: app/app/projects/[slug]/rollback-button.tsx:90
+msgid "Restore this version? Your site address will serve it right away."
+msgstr "Restore this version? Your site address will serve it right away."
+
+#: app/app/projects/[slug]/versions/page.tsx:68
+msgid "Restoring puts an earlier version back on the live address. Nothing is "
+"deleted. A version's own address opens only for you and the project's "
+"members."
+msgstr "Restoring puts an earlier version back on the live address. Nothing is "
+"deleted. A version's own address opens only for you and the project's "
+"members."
+
+#: components/review-link.tsx:62
+msgid "Review & comment"
+msgstr "Review & comment"
+
+#: lib/review/strings.ts:90
+msgid "Review menu"
+msgstr "Review menu"
+
+#: lib/review/change.ts:66
+msgid "Right"
+msgstr "Right"
+
+#: app/app/files/files-table.tsx:180
+#: lib/review/strings.ts:117
+msgid "Role"
+msgstr "Role"
+
+#: app/app/projects/access-controls.tsx:246
+#: lib/review/strings.ts:127
+msgid "Role by link"
+msgstr "Role by link"
+
+#. placeholder {0}: row.email
+#: app/app/projects/new/create-access-fields.tsx:138
+msgid "Role for {0}"
+msgstr "Role for {0}"
+
+#: app/app/projects/[slug]/access-people.tsx:104
+#: lib/review/strings.ts:137
+msgid "Role for the invitation"
+msgstr "Role for the invitation"
+
+#. placeholder {0}: invite.email
+#. placeholder {0}: member.email
+#: app/app/projects/[slug]/access-people.tsx:290
+#: app/app/projects/[slug]/access-people.tsx:311
+msgid "Role of {0}"
+msgstr "Role of {0}"
+
+#: lib/review/strings.ts:143
+msgid "Role to grant"
+msgstr "Role to grant"
+
+#: app/app/projects/[slug]/access-requests.tsx:138
+msgid "Role to grant {who}"
+msgstr "Role to grant {who}"
+
+#: app/app/projects/[slug]/access-general.tsx:210
+#: app/app/projects/[slug]/project-title.tsx:133
+#: app/app/settings/webhook-dialog.tsx:405
+#: lib/review/strings.ts:29
+msgid "Save"
+msgstr "Save"
+
+#: app/set-password/set-password-form.tsx:86
+msgid "Save and continue"
+msgstr "Save and continue"
+
+#: app/app/settings/webhook-dialog.tsx:250
+msgid "Saved. Type a new key to replace it"
+msgstr "Saved. Type a new key to replace it"
+
+#: app/app/projects/[slug]/access-general.tsx:112
+#: lib/review/strings.ts:131
+msgid "Search engine indexing"
+msgstr "Search engine indexing"
+
+#: app/oauth/consent/consent-form.tsx:120
+msgid "See"
+msgstr "See"
+
+#: app/app/projects/[slug]/leads/page.tsx:223
+msgid "See all leads"
+msgstr "See all leads"
+
+#: lib/review/strings.ts:60
+msgctxt "mention list key hint"
+msgid "select"
+msgstr "select"
+
+#. placeholder {0}: project.name
+#: app/app/files/file-parts.tsx:102
+msgid "Select {0}"
+msgstr "Select {0}"
+
+#: app/app/files/files-list.tsx:330
+#: app/app/files/files-table.tsx:167
+msgid "Select all"
+msgstr "Select all"
+
+#: app/app/settings/webhook-dialog.tsx:319
+msgid "Selected agents"
+msgstr "Selected agents"
+
+#: app/app/files/files-list.tsx:254
+msgid "Selected: {selectedCount}"
+msgstr "Selected: {selectedCount}"
+
+#: lib/review/change.ts:60
+msgid "Semibold"
+msgstr "Semibold"
+
+#: lib/review/strings.ts:24
+msgid "Send"
+msgstr "Send"
+
+#: app/login/code-step.tsx:94
+msgid "Send a new code"
+msgstr "Send a new code"
+
+#: app/app/settings/webhook-dialog.tsx:402
+msgid "Send test"
+msgstr "Send test"
+
+#: app/app/settings/webhook-dialog.tsx:258
+msgid "Sent as “Authorization: Bearer <key>”. Copy both from your Grok Bot "
+"routine."
+msgstr "Sent as “Authorization: Bearer <key>”. Copy both from your Grok Bot "
+"routine."
+
+#: app/login/code-step.tsx:43
+msgid "Sent to {email}"
+msgstr "Sent to {email}"
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:72
+msgid "Sent to {who}."
+msgstr "Sent to {who}."
+
+#: app/set-password/set-password-form.tsx:54
+msgid "Set a password"
+msgstr "Set a password"
+
+#: app/app/files/row-menu.tsx:70
+#: app/app/projects/[slug]/tabs-nav.tsx:46
+#: app/app/settings/page.tsx:38
+#: components/account-menu.tsx:120
+msgid "Settings"
+msgstr "Settings"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:27
+msgid "several of several"
+msgstr "several of several"
+
+#: app/app/files/row-menu.tsx:74
+msgid "Share"
+msgstr "Share"
+
+#: app/app/shared-mark.tsx:32
+msgid "Shared"
+msgstr "Shared"
+
+#: app/app/files/section-title.tsx:13
+msgid "Shared with me"
+msgstr "Shared with me"
+
+#: app/app/projects/[slug]/forms/field-type-label.tsx:13
+msgid "short text"
+msgstr "short text"
+
+#: app/app/projects/[slug]/events-feed.tsx:305
+#: app/app/projects/[slug]/leads/page.tsx:170
+msgid "Show earlier"
+msgstr "Show earlier"
+
+#: app/app/projects/[slug]/mark-switch.tsx:70
+msgid "Show the branding on this project"
+msgstr "Show the branding on this project"
+
+#: app/app/files/files-list.tsx:363
+msgid "Showing {from}–{to} of {total}"
+msgstr "Showing {from}–{to} of {total}"
+
+#: app/invite/[token]/invite-accept.tsx:47
+#: app/login/code-step.tsx:88
+#: app/login/email-step.tsx:183
+#: app/login/password-step.tsx:93
+#: lib/review/strings.ts:156
+msgid "Sign in"
+msgstr "Sign in"
+
+#: app/login/email-step.tsx:181
+msgid "Sign in or sign up"
+msgstr "Sign in or sign up"
+
+#: lib/visibility/screens.ts:113
+msgid "Sign in to {COMPANY_PRODUCT_NAME}"
+msgstr "Sign in to {COMPANY_PRODUCT_NAME}"
+
+#: lib/email/invite.ts:17
+msgid "Sign in to {productName}"
+msgstr "Sign in to {productName}"
+
+#: lib/email/project-access.ts:84
+msgid "Sign in to {productName} with this email to open it — the role starts "
+"the first time you do."
+msgstr "Sign in to {productName} with this email to open it — the role starts "
+"the first time you do."
+
+#: app/login/email-step.tsx:199
+msgid "Sign in to connect {chatName}."
+msgstr "Sign in to connect {chatName}."
+
+#: app/login/email-step.tsx:197
+msgid "Sign in to connect the chat app."
+msgstr "Sign in to connect the chat app."
+
+#: app/login/email-step.tsx:179
+msgid "Sign in to open this project"
+msgstr "Sign in to open this project"
+
+#: lib/review/strings.ts:155
+#: lib/review/strings.ts:209
+msgid "Sign in to request access."
+msgstr "Sign in to request access."
+
+#: app/login/password-step.tsx:99
+msgid "Sign in with a code"
+msgstr "Sign in with a code"
+
+#: app/login/email-step.tsx:267
+msgid "Sign in with a password"
+msgstr "Sign in with a password"
+
+#: app/access/[host]/request-form.tsx:113
+msgid "Sign in with another email"
+msgstr "Sign in with another email"
+
+#: app/banned/ban-sign-out.tsx:15
+#: components/account-menu.tsx:141
+msgid "Sign out"
+msgstr "Sign out"
+
+#: app/app/admin/page.tsx:77
+msgctxt "people column"
+msgid "Signed up"
+msgstr "Signed up"
+
+#: app/app/admin/people/[id]/record-marks.tsx:48
+msgid "Signed up {day}"
+msgstr "Signed up {day}"
+
+#: app/invite/[token]/invite-accept.tsx:34
+#: app/invite/[token]/invite-accept.tsx:37
+#: app/login/first-launch-form.tsx:41
+#: app/login/first-launch-form.tsx:49
+#: app/login/login-form.tsx:350
+#: lib/review/strings.ts:178
+#: lib/review/strings.ts:188
+#: lib/review/strings.ts:206
+msgid "Something went wrong. Please try again."
+msgstr "Something went wrong. Please try again."
+
+#: app/app/projects/[slug]/settings/page.tsx:108
+msgid "Space"
+msgstr "Space"
+
+#: app/app/projects/[slug]/settings/page.tsx:121
+msgid "Space is getting tight."
+msgstr "Space is getting tight."
+
+#. placeholder {0}: megabytes(allowanceBytes)
+#: app/app/projects/[slug]/settings/page.tsx:97
+msgid "Space: {0} MB. What the live version weighs was not recorded when it was "
+"published."
+msgstr "Space: {0} MB. What the live version weighs was not recorded when it "
+"was published."
+
+#: lib/review/strings.ts:77
+msgid "Style"
+msgstr "Style"
+
+#: app/app/files/files-list.tsx:277
+msgid "Table"
+msgstr "Table"
+
+#: app/app/files/files-list.tsx:292
+msgid "Tag filter"
+msgstr "Tag filter"
+
+#: app/app/files/files-table.tsx:183
+#: app/app/files/row-menu.tsx:90
+msgid "Tags"
+msgstr "Tags"
+
+#: app/app/files/tag-editor.tsx:152
+msgid "Tags of {name}"
+msgstr "Tags of {name}"
+
+#: lib/review/strings.ts:76
+msgid "Text"
+msgstr "Text"
+
+#: lib/review/change.ts:42
+msgid "Text color"
+msgstr "Text color"
+
+#: app/app/projects/new/create-project-form.tsx:101
+msgid "That address is reserved. Pick another."
+msgstr "That address is reserved. Pick another."
+
+#: app/app/projects/new/create-project-form.tsx:100
+msgid "That address is taken. Pick another."
+msgstr "That address is taken. Pick another."
+
+#: app/login/login-form.tsx:348
+msgid "That code did not work. Check it and try again."
+msgstr "That code did not work. Check it and try again."
+
+#: app/login/login-form.tsx:344
+msgid "That code has expired. Ask for a new one and try again."
+msgstr "That code has expired. Ask for a new one and try again."
+
+#: lib/review/strings.ts:185
+msgid "That did not come from this page. Reload it and try again."
+msgstr "That did not come from this page. Reload it and try again."
+
+#: app/app/projects/[slug]/domain-card.tsx:116
+msgid "That does not look like a valid domain. Enter a domain like example.com."
+msgstr "That does not look like a valid domain. Enter a domain like "
+"example.com."
+
+#: app/app/projects/[slug]/domain-card.tsx:112
+msgid "That domain is already active on another project. Pick another."
+msgstr "That domain is already active on another project. Pick another."
+
+#: app/login/login-form.tsx:307
+msgid "That email and password did not work."
+msgstr "That email and password did not work."
+
+#: app/app/projects/[slug]/access-people.tsx:59
+#: lib/review/strings.ts:204
+msgid "That email is already invited. Change its role in the list."
+msgstr "That email is already invited. Change its role in the list."
+
+#: lib/review/strings.ts:191
+msgid "That is a lot of remarks at once. Wait a moment and send it again."
+msgstr "That is a lot of remarks at once. Wait a moment and send it again."
+
+#: app/app/projects/new/create-project-form.tsx:118
+msgid "That is your own email: you own this project. Nothing was created."
+msgstr "That is your own email: you own this project. Nothing was created."
+
+#: lib/review/strings.ts:187
+msgid "That message is gone. Reload the page."
+msgstr "That message is gone. Reload the page."
+
+#: app/app/projects/[slug]/access-people.tsx:58
+#: lib/review/strings.ts:203
+msgid "That person already has access. Change their role in the list."
+msgstr "That person already has access. Change their role in the list."
+
+#: lib/review/strings.ts:205
+msgid "That person no longer has access. Reload the page."
+msgstr "That person no longer has access. Reload the page."
+
+#: lib/review/strings.ts:208
+msgid "That request is already decided. Reload the page."
+msgstr "That request is already decided. Reload the page."
+
+#: lib/review/strings.ts:186
+msgid "That thread is gone. Reload the page."
+msgstr "That thread is gone. Reload the page."
+
+#: app/app/settings/webhook-dialog.tsx:375
+msgid "The address accepted the test call"
+msgstr "The address accepted the test call"
+
+#: app/app/settings/webhook-dialog.tsx:186
+msgid "The address answered {status}"
+msgstr "The address answered {status}"
+
+#: app/app/settings/webhook-dialog.tsx:379
+msgid "The address did not accept the test call"
+msgstr "The address did not accept the test call"
+
+#: app/app/settings/webhook-dialog.tsx:188
+msgid "The address did not answer in time"
+msgstr "The address did not answer in time"
+
+#: app/app/projects/[slug]/settings/page.tsx:154
+msgid "The branding is hidden."
+msgstr "The branding is hidden."
+
+#: app/app/projects/[slug]/settings/page.tsx:154
+msgid "The branding is shown."
+msgstr "The branding is shown."
+
+#: app/app/projects/[slug]/domain-card.tsx:338
+msgid "The domain does not point to us yet. Changes at your provider can take a "
+"while — try again later."
+msgstr "The domain does not point to us yet. Changes at your provider can take "
+"a while — try again later."
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:74
+msgid "The email to {who} did not go out. Send this link yourself."
+msgstr "The email to {who} did not go out. Send this link yourself."
+
+#: app/app/settings/webhook-dialog.tsx:77
+msgid "The key must be one line without spaces"
+msgstr "The key must be one line without spaces"
+
+#: lib/email/invite.ts:18
+msgid "The link works once and for a limited time."
+msgstr "The link works once and for a limited time."
+
+#: app/app/settings/webhook-dialog.tsx:73
+msgid "The name is too long"
+msgstr "The name is too long"
+
+#: lib/review/strings.ts:195
+msgid "The new text is too long. Shorten it and send again."
+msgstr "The new text is too long. Shorten it and send again."
+
+#: lib/email/project-access.ts:155
+msgid "The owner of {projectName} declined your access request."
+msgstr "The owner of {projectName} declined your access request."
+
+#: lib/email/project-access.ts:142
+msgid "The owner of {projectName} granted your request. Your role: {role}."
+msgstr "The owner of {projectName} granted your request. Your role: {role}."
+
+#: lib/review/strings.ts:151
+msgid "The owner will choose your role."
+msgstr "The owner will choose your role."
+
+#: app/app/projects/[slug]/access-general.tsx:150
+#: lib/review/strings.ts:207
+msgid "The password needs at least {PASSWORD_MIN_LENGTH} characters."
+msgstr "The password needs at least {PASSWORD_MIN_LENGTH} characters."
+
+#: app/set-password/set-password-form.tsx:28
+msgid "The passwords do not match."
+msgstr "The passwords do not match."
+
+#: lib/email/project-access.ts:83
+msgid "The project is already in your {productName} panel."
+msgstr "The project is already in your {productName} panel."
+
+#: app/app/projects/[slug]/project-title.tsx:93
+msgid "The project owner already has a project with that name."
+msgstr "The project owner already has a project with that name."
+
+#: lib/review/strings.ts:111
+msgid "The request is personal: the owner adds you to the people and chooses "
+"the role. The role by link stays the same for everyone else."
+msgstr "The request is personal: the owner adds you to the people and chooses "
+"the role. The role by link stays the same for everyone else."
+
+#: app/app/projects/[slug]/access-general.tsx:91
+#: lib/review/strings.ts:134
+msgid "The site can show up in search."
+msgstr "The site can show up in search."
+
+#: app/app/projects/[slug]/page.tsx:87
+#: app/app/projects/[slug]/settings/page.tsx:200
+msgid "The site will stop opening and its versions will be gone. This cannot be "
+"undone."
+msgstr "The site will stop opening and its versions will be gone. This cannot "
+"be undone."
+
+#: app/app/files/files-list.tsx:416
+msgid "The sites stop opening, their addresses can never be used again, and the "
+"leads they received are deleted with them."
+msgstr "The sites stop opening, their addresses can never be used again, and "
+"the leads they received are deleted with them."
+
+#: app/app/files/files-tiles.tsx:73
+msgid "The visitors chart appears after the first publish"
+msgstr "The visitors chart appears after the first publish"
+
+#. placeholder {0}: tool.label
+#: components/connect-block.tsx:41
+msgid "Then paste this to {0}"
+msgstr "Then paste this to {0}"
+
+#: app/oauth/consent/consent-form.tsx:78
+msgid "this chat app"
+msgstr "this chat app"
+
+#: lib/email/template.ts:38
+msgid "This code expires in {minutes, plural, one {# minute} other {# "
+"minutes}}."
+msgstr "This code expires in {minutes, plural, one {# minute} other {# "
+"minutes}}."
+
+#: app/app/projects/[slug]/domain-card.tsx:227
+msgid "This domain is now active on another project. Disconnect it here and "
+"connect a different one."
+msgstr "This domain is now active on another project. Disconnect it here and "
+"connect a different one."
+
+#: lib/review/strings.ts:45
+msgid "This element is no longer on the page."
+msgstr "This element is no longer on the page."
+
+#: lib/site/unavailable.ts:43
+msgid "This form is unavailable."
+msgstr "This form is unavailable."
+
+#: app/invite/[token]/invite-accept.tsx:33
+msgid "This invite link no longer works. Ask the admin for a new one."
+msgstr "This invite link no longer works. Ask the admin for a new one."
+
+#: lib/review/strings.ts:72
+msgid "This is a past version. Remarks go on the newer one."
+msgstr "This is a past version. Remarks go on the newer one."
+
+#: app/app/projects/[slug]/access-people.tsx:57
+#: lib/review/strings.ts:202
+#: lib/review/strings.ts:210
+msgid "This is your project."
+msgstr "This is your project."
+
+#: app/app/projects/[slug]/leads/[id]/page.tsx:79
+msgid "This lead came in with no fields filled in."
+msgstr "This lead came in with no fields filled in."
+
+#: app/app/admin/people/[id]/invite-link-control.tsx:78
+msgid "This link is shown once. Copy it now: after you close this window nobody "
+"can see it again."
+msgstr "This link is shown once. Copy it now: after you close this window "
+"nobody can see it again."
+
+#: app/app/admin/people/[id]/password-control.tsx:103
+msgid "This password is shown once. Copy it now: after you close this window "
+"nobody can see it again."
+msgstr "This password is shown once. Copy it now: after you close this window "
+"nobody can see it again."
+
+#: app/app/projects/[slug]/domain-card.tsx:114
+msgid "This project already has a domain. Refresh the page."
+msgstr "This project already has a domain. Refresh the page."
+
+#: extensions/refusal-reasons.ts:8
+msgid "This project has been blocked by an administrator."
+msgstr "This project has been blocked by an administrator."
+
+#: lib/review/strings.ts:181
+msgid "This project has no room for more messages. Delete the ones you no "
+"longer need."
+msgstr "This project has no room for more messages. Delete the ones you no "
+"longer need."
+
+#: lib/visibility/screens.ts:94
+msgid "This project is password protected"
+msgstr "This project is password protected"
+
+#: lib/site/unavailable.ts:25
+msgid "This site is unavailable."
+msgstr "This site is unavailable."
+
+#: lib/review/strings.ts:192
+msgid "This version has taken on as many reviewers as it can hold. Ask whoever "
+"sent you the link."
+msgstr "This version has taken on as many reviewers as it can hold. Ask whoever "
+"sent you the link."
+
+#: lib/review/strings.ts:183
+msgid "This version no longer takes remarks. Reload the page."
+msgstr "This version no longer takes remarks. Reload the page."
+
+#: lib/visibility/screens.ts:126
+msgid "This version was deleted"
+msgstr "This version was deleted"
+
+#: lib/review/strings.ts:93
+msgid "Threads"
+msgstr "Threads"
+
+#: app/app/files/files-list.tsx:277
+msgid "Tiles"
+msgstr "Tiles"
+
+#: app/app/files/files-table.tsx:120
+msgid "Today"
+msgstr "Today"
+
+#: app/app/projects/new/create-project-form.tsx:123
+msgid "Too many addresses asked about just now. Wait a moment and try again."
+msgstr "Too many addresses asked about just now. Wait a moment and try again."
+
+#: app/app/projects/[slug]/access-people.tsx:61
+#: lib/review/strings.ts:200
+msgid "Too many attempts. Please try again in a moment."
+msgstr "Too many attempts. Please try again in a moment."
+
+#. placeholder {0}: problem.minutes
+#: lib/visibility/screens.ts:100
+msgid "Too many attempts. Try again in {0} min."
+msgstr "Too many attempts. Try again in {0} min."
+
+#: app/app/projects/[slug]/domain-card.tsx:222
+msgid "Too many checks. Please try again in a moment."
+msgstr "Too many checks. Please try again in a moment."
+
+#: app/login/login-form.tsx:193
+msgid "Too many code requests for now."
+msgstr "Too many code requests for now."
+
+#: app/app/projects/new/create-project-form.tsx:120
+msgid "Too many people invited today. Try again tomorrow. Nothing was created."
+msgstr "Too many people invited today. Try again tomorrow. Nothing was created."
+
+#: app/app/settings/webhook-dialog.tsx:177
+msgid "Too many tests. Try again in a minute"
+msgstr "Too many tests. Try again in a minute"
+
+#: app/login/login-form.tsx:346
+msgid "Too many tries with that code. Ask for a new one to continue."
+msgstr "Too many tries with that code. Ask for a new one to continue."
+
+#: app/login/password-step.tsx:84
+msgid "Too many tries. Try again in {retryAfter} sec."
+msgstr "Too many tries. Try again in {retryAfter} sec."
+
+#: lib/review/strings.ts:91
+msgid "Tools"
+msgstr "Tools"
+
+#: app/app/projects/new/create-project-form.tsx:103
+msgid "Two hyphens in a row are reserved for version addresses. Use single "
+"hyphens."
+msgstr "Two hyphens in a row are reserved for version addresses. Use single "
+"hyphens."
+
+#: app/app/admin/people/[id]/project-menu.tsx:76
+msgid "Unblock"
+msgstr "Unblock"
+
+#: lib/review/strings.ts:66
+msgid "unplaced"
+msgstr "unplaced"
+
+#: app/app/files/tag-editor.tsx:67
+#: app/app/files/tag-editor.tsx:195
+msgid "Up to {TAGS_MAX} tags"
+msgstr "Up to {TAGS_MAX} tags"
+
+#: app/app/files/files-table.tsx:186
+msgid "Updated"
+msgstr "Updated"
+
+#: app/app/projects/new/create-project-form.tsx:130
+msgid "Use 1-63 lowercase letters, digits and hyphens (not starting or ending "
+"with a hyphen)."
+msgstr "Use 1-63 lowercase letters, digits and hyphens (not starting or ending "
+"with a hyphen)."
+
+#: app/app/projects/[slug]/project-title.tsx:95
+#: app/app/projects/new/create-project-form.tsx:187
+msgid "Use a single emoji."
+msgstr "Use a single emoji."
+
+#: app/login/first-launch-form.tsx:25
+#: app/set-password/set-password-form.tsx:24
+msgid "Use at least {MIN_PASSWORD_LENGTH} characters."
+msgstr "Use at least {MIN_PASSWORD_LENGTH} characters."
+
+#: app/app/projects/new/create-project-form.tsx:237
+msgid "Use lowercase latin letters, digits and hyphens, 1-63 characters."
+msgstr "Use lowercase latin letters, digits and hyphens, 1-63 characters."
+
+#: app/app/projects/[slug]/domain-card.tsx:370
+msgid "Verify"
+msgstr "Verify"
+
+#: app/app/projects/[slug]/versions/page.tsx:57
+msgid "Version history"
+msgstr "Version history"
+
+#: app/app/files/row-menu.tsx:79
+#: app/app/projects/[slug]/tabs-nav.tsx:45
+msgid "Versions"
+msgstr "Versions"
+
+#: app/app/admin/people/[id]/projects-table.tsx:28
+msgctxt "projects column"
+msgid "Versions"
+msgstr "Versions"
+
+#. placeholder {0}: project.name
+#: app/app/site-facts.tsx:131
+msgid "Visitor trend of {0}, {periodLabel}"
+msgstr "Visitor trend of {0}, {periodLabel}"
+
+#: app/app/projects/[slug]/analytics-card.tsx:143
+msgid "Visitors"
+msgstr "Visitors"
+
+#: app/app/projects/[slug]/domain-card.tsx:292
+msgid "Waiting for DNS"
+msgstr "Waiting for DNS"
+
+#: app/login/login-form.tsx:196
+msgid "We could not send the code. Please try again."
+msgstr "We could not send the code. Please try again."
+
+#: app/app/settings/webhook-dialog.tsx:207
+msgid "Webhook"
+msgstr "Webhook"
+
+#: app/app/settings/webhooks-section.tsx:79
+msgid "Webhooks"
+msgstr "Webhooks"
+
+#: lib/review/change.ts:45
+msgid "Weight"
+msgstr "Weight"
+
+#: app/login/email-step.tsx:265
+msgid "Were you given a password?"
+msgstr "Were you given a password?"
+
+#: lib/review/strings.ts:22
+msgid "What should change?"
+msgstr "What should change?"
+
+#: lib/review/strings.ts:55
+msgid "What should change? @ to call an agent"
+msgstr "What should change? @ to call an agent"
+
+#: app/app/projects/[slug]/settings/page.tsx:91
+msgid "What the live version takes of the space one version may have."
+msgstr "What the live version takes of the space one version may have."
+
+#: app/app/files/files-section.tsx:33
+msgid "When someone gives you access to their project, it appears here."
+msgstr "When someone gives you access to their project, it appears here."
+
+#: app/app/projects/[slug]/access-card.tsx:97
+#: app/app/projects/access-controls.tsx:232
+#: app/app/projects/new/create-access-fields.tsx:97
+#: lib/review/strings.ts:116
+msgid "Who opens the site"
+msgstr "Who opens the site"
+
+#: lib/review/strings.ts:179
+msgid "Write the remark first."
+msgstr "Write the remark first."
+
+#: lib/visibility/screens.ts:99
+msgid "Wrong password"
+msgstr "Wrong password"
+
+#: app/app/projects/[slug]/leads/[id]/lead-value.tsx:23
+#: lib/email/leads-digest.ts:46
+msgid "yes"
+msgstr "yes"
+
+#: app/app/files/files-table.tsx:120
+msgid "Yesterday"
+msgstr "Yesterday"
+
+#: app/app/projects/[slug]/access-people.tsx:158
+#: lib/review/strings.ts:49
+msgid "you"
+msgstr "you"
+
+#: app/app/projects/[slug]/project-title.tsx:89
+#: app/app/projects/new/create-project-form.tsx:97
+msgid "You already have a project with that name."
+msgstr "You already have a project with that name."
+
+#: lib/email/leads-digest.ts:81
+#: lib/email/remarks-digest.ts:78
+msgid "You are getting this because you have access to {projectName} in "
+"{productName}."
+msgstr "You are getting this because you have access to {projectName} in "
+"{productName}."
+
+#: lib/review/strings.ts:171
+msgid "You are here as {name}"
+msgstr "You are here as {name}"
+
+#: app/invite/[token]/invite-accept.tsx:45
+#: lib/email/invite.ts:15
+msgid "You are invited to {productName}"
+msgstr "You are invited to {productName}"
+
+#: lib/email/project-access.ts:79
+msgid "You are invited to {projectName}"
+msgstr "You are invited to {projectName}"
+
+#: app/oauth/consent/consent-form.tsx:164
+msgid "You are signed in as {email}. The chat will learn this address."
+msgstr "You are signed in as {email}. The chat will learn this address."
+
+#: lib/email/project-access.ts:157
+msgid "You can ask again from the project's address."
+msgstr "You can ask again from the project's address."
+
+#: app/login/code-step.tsx:79
+#: app/login/email-step.tsx:248
+msgid "You can ask for a new code in {retryAfter} sec."
+msgstr "You can ask for a new code in {retryAfter} sec."
+
+#: lib/review/strings.ts:107
+msgid "You can't comment"
+msgstr "You can't comment"
+
+#: app/access/[host]/request-form.tsx:91
+msgid "You don't have access to this project"
+msgstr "You don't have access to this project"
+
+#: lib/email/project-access.ts:140
+msgid "You have access to {projectName}"
+msgstr "You have access to {projectName}"
+
+#: app/app/settings/webhook-dialog.tsx:325
+msgid "You have no connected agents yet"
+msgstr "You have no connected agents yet"
+
+#: app/app/settings/webhook-dialog.tsx:83
+msgid "You have reached the limit of webhooks"
+msgstr "You have reached the limit of webhooks"
+
+#: lib/review/strings.ts:211
+msgid "You no longer have access to this project. Reload the page."
+msgstr "You no longer have access to this project. Reload the page."
+
+#: app/set-password/set-password-form.tsx:55
+msgid "You will sign in to {email} with it."
+msgstr "You will sign in to {email} with it."
+
+#: app/access/[host]/request-form.tsx:92
+msgid "You're signed in as {email}"
+msgstr "You're signed in as {email}"
+
+#: lib/email/account-banned.ts:17
+msgid "Your {productName} account has been suspended"
+msgstr "Your {productName} account has been suspended"
+
+#: extensions/refusal-reasons.ts:9
+msgid "Your {productName} account has been suspended by an administrator."
+msgstr "Your {productName} account has been suspended by an administrator."
+
+#: lib/email/template.ts:35
+msgid "Your {productName} sign-in code"
+msgstr "Your {productName} sign-in code"
+
+#: lib/review/strings.ts:189
+msgid "Your access to this version has expired. Reload the page."
+msgstr "Your access to this version has expired. Reload the page."
+
+#: extensions/refusal-reasons.ts:7
+msgid "Your account has been suspended by an administrator."
+msgstr "Your account has been suspended by an administrator."
+
+#: app/banned/ban-page.tsx:21
+msgid "Your account is suspended"
+msgstr "Your account is suspended"
+
+#: app/app/projects/[slug]/forms/page.tsx:241
+msgid "Your agent declares the keys a form submits, and the site must send "
+"exactly those. The wording a visitor reads is not part of it — your "
+"agent can reword the page without touching the form."
+msgstr "Your agent declares the keys a form submits, and the site must send "
+"exactly those. The wording a visitor reads is not part of it — your "
+"agent can reword the page without touching the form."
+
+#: app/login/login-form.tsx:146
+msgid "Your GitHub account has no verified primary email. Verify it on GitHub, "
+"or sign in with a code."
+msgstr "Your GitHub account has no verified primary email. Verify it on GitHub, "
+"or sign in with a code."
+
+#: app/login/login-form.tsx:145
+msgid "Your GitHub account has no verified primary email. Verify it on GitHub."
+msgstr "Your GitHub account has no verified primary email. Verify it on GitHub."
+
+#: extensions/refusal-reasons.ts:11
+msgid "Your project {projectName} ({address}) has been blocked by an "
+"administrator."
+msgstr "Your project {projectName} ({address}) has been blocked by an "
+"administrator."
+
+#: lib/email/project-blocked.ts:25
+msgid "Your project {projectName} has been blocked"
+msgstr "Your project {projectName} has been blocked"
+
+#: lib/email/project-access.ts:153
+msgid "Your request for {projectName} was declined"
+msgstr "Your request for {projectName} was declined"
+
+#: lib/review/strings.ts:108
+msgid "Your role"
+msgstr "Your role"
+
+#: lib/review/strings.ts:109
+msgid "Your role by link"
+msgstr "Your role by link"
+
+#: lib/review/strings.ts:190
+msgid "Your role in this project changed. Reload the page."
+msgstr "Your role in this project changed. Reload the page."
+
+#. placeholder {0}: roles[role]
+#: app/app/projects/[slug]/access-card.tsx:73
+msgid "Your role: {0}."
+msgstr "Your role: {0}."
+
+#: lib/email/template.ts:36
+msgid "Your sign-in code"
+msgstr "Your sign-in code"
+
+#: app/app/projects/[slug]/domain-card.tsx:312
+msgid "Your site opens on your own domain over a secure connection."
+msgstr "Your site opens on your own domain over a secure connection."
+
+#: lib/email/account-banned.ts:21
+msgid "Your sites no longer open. If you believe this is a mistake, contact "
+"your administrator."
+msgstr "Your sites no longer open. If you believe this is a mistake, contact "
+"your administrator."
+
+#: lib/email/account-banned.ts:22
+msgid "Your sites no longer open. If you believe this is a mistake, write to "
+"{supportEmail}."
+msgstr "Your sites no longer open. If you believe this is a mistake, write to "
+"{supportEmail}."
+
+#: components/tool-grid.tsx:80
+msgid "Your tool"
+msgstr "Your tool"

@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "es2022"],
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "types": []
+  },
+  "files": [
+    "lib/review/widget-constants.d.ts",
+    "lib/review/selector.js",
+    "lib/review/panels.js",
+    "lib/review/messages.js",
+    "lib/review/menu.js",
+    "lib/review/access-window.js",
+    "lib/review/access-controls.js",
+    "lib/review/peek.js",
+    "lib/review/mention.js",
+    "lib/review/change.js",
+    "lib/review/tabs.js",
+    "lib/review/edit-text.js",
+    "lib/review/edit-style.js",
+    "lib/review/doc-page.js",
+    "lib/review/host.js",
+    "lib/review/widget.js",
+    "lib/review/closing.js",
+    "lib/review/live.js",
+    "lib/review/live-apply.js",
+    "lib/review/boot.js"
+  ]
+}
